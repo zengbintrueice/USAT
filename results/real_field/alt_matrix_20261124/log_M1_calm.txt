@@ -1,0 +1,19 @@
+M1 T1_DriftTransit seed=0 err=79.1 t=247s dist=822 (0.2s)
+M1 T1_DriftTransit seed=1 err=43.3 t=238s dist=1034 (0.2s)
+M1 T1_DriftTransit seed=2 err=60.8 t=223s dist=774 (0.2s)
+M1 T2_ADD1D seed=0 err=28.4 t=506s dist=2626 (0.3s)
+M1 T2_ADD1D seed=1 err=32.8 t=270s dist=1748 (0.2s)
+M1 T2_ADD1D seed=2 err=36.6 t=810s dist=5308 (0.3s)
+M1 T3_ADD2D seed=0 err=33.2 t=420s dist=2163 (0.8s)
+M1 T3_ADD2D seed=1 err=26.0 t=360s dist=2086 (0.7s)
+M1 T3_ADD2D seed=2 err=35.4 t=360s dist=1624 (0.7s)
+M1 T4_Sweep seed=0 err=231.4 t=41s dist=182 (0.2s)
+M1 T4_Sweep seed=1 err=238.0 t=41s dist=182 (0.2s)
+M1 T4_Sweep seed=2 err=200.2 t=41s dist=182 (0.2s)
+
+                            mean   std
+scenario method                      
+M1       T1_DriftTransit   61.0  17.9
+         T2_ADD1D          32.6   4.1
+         T3_ADD2D          31.5   4.9
+         T4_Sweep         223.2  20.2

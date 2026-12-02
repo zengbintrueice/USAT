@@ -1,0 +1,37 @@
+{
+ "scenario": "S4",
+ "rows": [
+  {
+   "t_s": 0.0,
+   "p_hit_inside_analytic": 0.9804,
+   "p_fa_outside_analytic": 0.0016,
+   "p_hit_inside_mc": 0.9795,
+   "p_fa_outside_mc": 0.0015,
+   "oil_area_share": 0.0689,
+   "oil_area_share_mc": 0.0691,
+   "transition_band_area_km2": 0.048,
+   "transition_band_share_of_oil": 0.1722,
+   "assumed_rho": 0.9,
+   "assumed_eps": 0.1,
+   "c_det": 0.2,
+   "sigma_n": 0.02,
+   "cell_size_m": 20.0
+  },
+  {
+   "t_s": 600.0,
+   "p_hit_inside_analytic": 0.9804,
+   "p_fa_outside_analytic": 0.0017,
+   "p_hit_inside_mc": 0.981,
+   "p_fa_outside_mc": 0.0019,
+   "oil_area_share": 0.0705,
+   "oil_area_share_mc": 0.0701,
+   "transition_band_area_km2": 0.049,
+   "transition_band_share_of_oil": 0.1725,
+   "assumed_rho": 0.9,
+   "assumed_eps": 0.1,
+   "c_det": 0.2,
+   "sigma_n": 0.02,
+   "cell_size_m": 20.0
+  }
+ ]
+}

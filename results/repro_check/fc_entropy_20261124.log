@@ -1,0 +1,18 @@
+<python-env>/Lib/site-packages/cupy/_environment.py:284: UserWarning: CUDA path could not be detected. Set CUDA_PATH environment variable if CuPy fails to load.
+  warnings.warn(
+S1 ADD seed=0 err=10.5 t=1407s dist=9201 (124.7s)
+S1 ADD seed=1 err=29.3 t=1800s dist=12099 (158.2s)
+S1 ADD seed=2 err=17.5 t=1702s dist=11598 (149.7s)
+S1 ADD seed=3 err=10.5 t=1396s dist=7830 (124.8s)
+S1 ADD seed=4 err=9.5 t=1432s dist=8806 (126.8s)
+S1 ADD seed=5 err=101.5 t=1646s dist=11744 (146.1s)
+S1 ADD seed=6 err=100.0 t=1299s dist=8193 (114.4s)
+S1 ADD seed=7 err=7.4 t=1485s dist=10252 (131.3s)
+S1 ADD seed=8 err=12.6 t=1126s dist=7706 (100.1s)
+S1 ADD seed=9 err=11.9 t=1465s dist=8940 (128.8s)
+manifest -> results/repro_check/manifest_repro_check.json (code 878080d048f2b084)
+
+                  mean   std
+scenario method            
+S1       ADD     31.1  37.2
+exit=0 at 2026-11-24T22:26:07.2509667+08:00

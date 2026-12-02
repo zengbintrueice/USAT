@@ -1,0 +1,36 @@
+# USV 参数 (real-scale Stage 1: 6 km domain, 300 x 300 cells of 20 m)
+usv:
+  # 数量
+  N: 5
+  # 最大速度 (m/s)
+  v_max: 1.5
+  # 通信半径 (m)
+  R_c: 1500.0
+  # 推进能耗 (J/m)
+  e_prop: 100.0
+  # 初始位置散布（米），在仿真域左侧
+  init_x_range: [50.0, 200.0]
+  init_y_range: [200.0, 1800.0]
+  # 采样间隔（秒），走航多久采一次
+  sample_interval: 20.0
+  # 采样噪声
+  sample_noise_std: 0.02
+
+# 栅格参数
+grid:
+  M: 300
+  N: 300
+  cell_size: 20.0  # 米
+
+# 障碍物
+obstacles:
+  - type: rectangle
+    x_min: 0.0
+    x_max: 300.0
+    y_min: 0.0
+    y_max: 300.0
+  - type: rectangle
+    x_min: 5700.0
+    x_max: 6000.0
+    y_min: 5700.0
+    y_max: 6000.0

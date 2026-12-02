@@ -1,0 +1,78 @@
+{
+ "scenario": "S4",
+ "seed": 0,
+ "n_samples": 1200,
+ "edge_m": 12.0,
+ "truth_offset": [
+  -300.0,
+  -0.0
+ ],
+ "lattice": {
+  "step_m": 125.0,
+  "half_m": 500.0,
+  "n_hypotheses": 81
+ },
+ "realised": {
+  "n": 1200,
+  "hit_rate_inside": 0.959349593495935,
+  "hit_rate_outside": 0.006289308176100629,
+  "share_inside": 0.205,
+  "hit_rate_inside_deep": 1.0
+ },
+ "models": {
+  "fixed": {
+   "e_delta": 50.0,
+   "e_delta_floor": 50.0,
+   "e_delta_excess": 0.0,
+   "mode_rank": 1,
+   "posterior_at_truth": 1.0,
+   "success_delta": 1,
+   "n_lock_0_9": 134
+  },
+  "matched": {
+   "e_delta": 50.0,
+   "e_delta_floor": 50.0,
+   "e_delta_excess": 0.0,
+   "mode_rank": 1,
+   "posterior_at_truth": 1.0,
+   "success_delta": 1,
+   "n_lock_0_9": 104
+  },
+  "loose": {
+   "e_delta": 50.0,
+   "e_delta_floor": 50.0,
+   "e_delta_excess": 0.0,
+   "mode_rank": 1,
+   "posterior_at_truth": 1.0,
+   "success_delta": 1,
+   "n_lock_0_9": 314
+  },
+  "tight": {
+   "e_delta": 50.0,
+   "e_delta_floor": 50.0,
+   "e_delta_excess": 0.0,
+   "mode_rank": 1,
+   "posterior_at_truth": 1.0,
+   "success_delta": 1,
+   "n_lock_0_9": 104
+  },
+  "boundary": {
+   "e_delta": 529.7405,
+   "e_delta_floor": 50.0,
+   "e_delta_excess": 479.7405,
+   "mode_rank": 48,
+   "posterior_at_truth": 0.0,
+   "success_delta": 0,
+   "n_lock_0_9": null
+  },
+  "boundary_capped": {
+   "e_delta": 529.7405,
+   "e_delta_floor": 50.0,
+   "e_delta_excess": 479.7405,
+   "mode_rank": 77,
+   "posterior_at_truth": 0.0,
+   "success_delta": 0,
+   "n_lock_0_9": null
+  }
+ }
+}

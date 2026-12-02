@@ -1,0 +1,22 @@
+# 真实油膜参数（仿真上帝视角，USV 不知道）
+spill:
+  # 初始中心位置（米），栅格坐标 (35, 50) 对应 700m, 1000m
+  x0: 700.0
+  y0: 1000.0
+  # 总溢油量（归一化浓度峰值）
+  M: 1.0
+  # 初始标准差（米）
+  sigma0: 150.0
+  # 扩散系数 D_x, D_y (m^2/s)
+  D_x: 0.05
+  D_y: 0.03
+  # 漂移速度 (m/s)
+  u_c: 0.3
+  v_c: 0.0
+  # 油膜形状: gaussian / bimodal / curved
+  shape: bimodal
+  # 双峰参数（shape=bimodal 时生效）
+  bimodal:
+    offset_x: 200.0
+    offset_y: -100.0
+    weight: 0.6

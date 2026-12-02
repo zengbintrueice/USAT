@@ -1,0 +1,272 @@
+{
+ "scenarios": "S4",
+ "seeds": [
+  "replay_S4_seed0.json",
+  "replay_S4_seed1.json",
+  "replay_S4_seed2.json",
+  "replay_S4_seed3.json",
+  "replay_S4_seed4.json"
+ ],
+ "models": {
+  "fixed": {
+   "e_delta": {
+    "median": 50.0,
+    "values": [
+     50.0,
+     50.0,
+     50.0,
+     50.0,
+     50.0
+    ]
+   },
+   "e_delta_excess": {
+    "median": 0.0,
+    "values": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "mode_rank": {
+    "median": 1,
+    "values": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "posterior_at_truth": {
+    "median": 1.0,
+    "values": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "success_delta": {
+    "median": 1,
+    "values": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "n_lock_0_9": {
+    "median": 134,
+    "values": [
+     134,
+     257,
+     56,
+     102,
+     638
+    ]
+   },
+   "n_seeds": 5,
+   "n_fail_lock": 0,
+   "success_rate": 1.0
+  },
+  "matched": {
+   "e_delta": {
+    "median": 50.0,
+    "values": [
+     50.0,
+     50.0,
+     50.0,
+     50.0,
+     50.0
+    ]
+   },
+   "e_delta_excess": {
+    "median": 0.0,
+    "values": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "mode_rank": {
+    "median": 1,
+    "values": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "posterior_at_truth": {
+    "median": 1.0,
+    "values": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "success_delta": {
+    "median": 1,
+    "values": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "n_lock_0_9": {
+    "median": 104,
+    "values": [
+     104,
+     196,
+     41,
+     43,
+     634
+    ]
+   },
+   "n_seeds": 5,
+   "n_fail_lock": 0,
+   "success_rate": 1.0
+  },
+  "boundary": {
+   "e_delta": {
+    "median": 529.7405,
+    "values": [
+     529.7405,
+     493.0771,
+     529.7405,
+     604.1523,
+     564.0257
+    ]
+   },
+   "e_delta_excess": {
+    "median": 479.7405,
+    "values": [
+     479.7405,
+     443.0771,
+     479.7405,
+     554.1523,
+     514.0257
+    ]
+   },
+   "mode_rank": {
+    "median": 48,
+    "values": [
+     48,
+     36,
+     44,
+     51,
+     51
+    ]
+   },
+   "posterior_at_truth": {
+    "median": 0.0,
+    "values": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "success_delta": {
+    "median": 0,
+    "values": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "n_lock_0_9": {
+    "median": null,
+    "values": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "n_seeds": 5,
+   "n_fail_lock": 5,
+   "success_rate": 0.0
+  },
+  "boundary_capped": {
+   "e_delta": {
+    "median": 564.0257,
+    "values": [
+     529.7405,
+     493.0771,
+     564.0257,
+     665.6763,
+     604.1523
+    ]
+   },
+   "e_delta_excess": {
+    "median": 514.0257,
+    "values": [
+     479.7405,
+     443.0771,
+     514.0257,
+     615.6763,
+     554.1523
+    ]
+   },
+   "mode_rank": {
+    "median": 77,
+    "values": [
+     77,
+     77,
+     78,
+     77,
+     78
+    ]
+   },
+   "posterior_at_truth": {
+    "median": 0.0,
+    "values": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "success_delta": {
+    "median": 0,
+    "values": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "n_lock_0_9": {
+    "median": null,
+    "values": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "n_seeds": 5,
+   "n_fail_lock": 5,
+   "success_rate": 0.0
+  }
+ }
+}

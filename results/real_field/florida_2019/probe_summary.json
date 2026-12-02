@@ -1,0 +1,17 @@
+{
+  "hours_in_box": 141,
+  "hours_with_radar": 141,
+  "nearest_cell_km_p50": 11.120241478948767,
+  "nearest_cell_km_max": 90.07416342292403,
+  "drifter_speed_p50": 0.42073232368440966,
+  "hfr_speed_p50": 0.6217716689212567,
+  "hourly_error_m_p50": 1640.7909246626537,
+  "hourly_error_m_p90": 5008.759842867025,
+  "hourly_error_m_max": 9844.16204209806,
+  "mean_error_m": 2376.841255671769,
+  "vector_bias_m_per_h": [
+    1077.9412710802374,
+    -161.79720338434606
+  ],
+  "radials_p50": 11.0
+}

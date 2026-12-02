@@ -1,0 +1,2 @@
+method,t90,total_distance,total_energy,n_comm_rounds,rmse,coverage,deployment_error,d_slick,cover_slick,scenario,seed,drift_u,drift_v,flow_scale,prior_offset,prior_offset_x,prior_offset_y
+B2_Converge,333.0,1324.5,132450.0,1,0.08503805995871155,0.0,715.2992407248036,608.4968980549892,0.0,S1,3,0.001037002033916047,0.1544761237390071,1.0,523.3688436117302,-34.34948211606587,-522.2404231212266

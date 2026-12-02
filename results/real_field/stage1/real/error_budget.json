@@ -1,0 +1,62 @@
+[
+  {
+    "scene": "M-00011",
+    "boundary_cells": 1792,
+    "fisher_trace": 11.217777777777783,
+    "crlb_m": 0.6027257845882458,
+    "floor_m": 35.35533905932738,
+    "mesh_nodes": 121,
+    "samples_for_30m": 0.00040364263489724053,
+    "samples_for_10m": 0.003632783714075164
+  },
+  {
+    "scene": "M-00493",
+    "boundary_cells": 1958,
+    "fisher_trace": 11.697777777777782,
+    "crlb_m": 0.5885610523926718,
+    "floor_m": 35.35533905932738,
+    "mesh_nodes": 121,
+    "samples_for_30m": 0.00038489345821507697,
+    "samples_for_10m": 0.003464041123935693
+  },
+  {
+    "scene": "M-00260",
+    "boundary_cells": 1136,
+    "fisher_trace": 6.7022222222222245,
+    "crlb_m": 0.8068071327160143,
+    "floor_m": 35.35533905932738,
+    "mesh_nodes": 121,
+    "samples_for_30m": 0.000723264166001596,
+    "samples_for_10m": 0.006509377494014364
+  },
+  {
+    "scene": "M-00630",
+    "boundary_cells": 760,
+    "fisher_trace": 4.284444444444446,
+    "crlb_m": 1.0724279962196024,
+    "floor_m": 35.35533905932738,
+    "mesh_nodes": 121,
+    "samples_for_30m": 0.0012778908967506575,
+    "samples_for_10m": 0.011501018070755913
+  },
+  {
+    "scene": "ow-0447",
+    "boundary_cells": 766,
+    "fisher_trace": 4.533333333333335,
+    "crlb_m": 0.9782146412321543,
+    "floor_m": 0.0,
+    "mesh_nodes": 289,
+    "samples_for_30m": 0.0010632265381343917,
+    "samples_for_10m": 0.009569038843209525
+  },
+  {
+    "scene": "ow-0775",
+    "boundary_cells": 2414,
+    "fisher_trace": 14.186666666666671,
+    "crlb_m": 0.5378405981722495,
+    "floor_m": 0.0,
+    "mesh_nodes": 1089,
+    "samples_for_30m": 0.0003214138989358702,
+    "samples_for_10m": 0.0028927250904228316
+  }
+]

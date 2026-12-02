@@ -1,0 +1,27 @@
+{
+  "kappa_nats": 1.7577796618689758,
+  "delta": 0.05,
+  "lattice": {
+    "controlled": {
+      "step": 125.0,
+      "half": 500.0,
+      "nodes": 81,
+      "m_star": 5,
+      "floor_max": 88.38834764831844
+    },
+    "field": {
+      "step": 75.0,
+      "half": 900.0,
+      "nodes": 625,
+      "m_star": 6,
+      "floor_max": 53.033008588991066
+    }
+  },
+  "step_for_10m": 14.14213562373095,
+  "field_scene": {
+    "offset_m": 523.3740943045341,
+    "floor_m": 30.5590812463846,
+    "excess_beyond_controlled_half_m": 23.374094304534083,
+    "inside_field_half": true
+  }
+}

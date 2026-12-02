@@ -1,0 +1,2326 @@
+{
+ "hfr_archive": "https://www.ncei.noaa.gov/data/oceans/ioos/hfradar/rtv",
+ "hfr_product": "hfr_usegc_<res>_rtv_uwls_<provider> (USEGC, RTV, UWLS)",
+ "drifter_source": "https://osmc.noaa.gov/erddap/tabledap/drifter_hourly_qc",
+ "drifter_6h_source": "https://osmc.noaa.gov/erddap/tabledap/drifter_6hour_qc",
+ "files": {
+  "hfr/201902010000_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 251623,
+   "sha256": "9d0a8a65b951a9e4e06dbc54371acaeec27ed855178414a5cf572197e625514b",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902010000_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 141995,
+   "sha256": "88e7050767202db9388ee9e073db9ec3b25eb5a02961d0447d12d4dfd1cf71ee",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902010100_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 254393,
+   "sha256": "505f5d92ac22bdc45cb281d5c9cf4c135c05661ec13feacfa8d446b34bffa7ab",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902010100_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 143227,
+   "sha256": "f63c181ba4ee0264f99792baa4e9e3acb20ee8c257c54b953d1f5b70e55d6561",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902010200_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 258947,
+   "sha256": "bd8c77e51b27b56e5647edf2794791b7f5eb0eb8396cf2a67179d10b7bf146cb",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902010200_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 143430,
+   "sha256": "1309435b4a3c7d31bc9ccc83db8042b3851256af329967e28bae8a4f99705dec",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902010300_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 255722,
+   "sha256": "6b237c1a0e6ef0a4b035e97a33a14e7cf930dcb395f7fa0d62d9622709f67345",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902010300_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 137138,
+   "sha256": "6ee3354606541d82c03a015dcb76576d5a75ba218d098764a43c3a9b773aa7f5",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902010400_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 260233,
+   "sha256": "ecc1ba02279f35b61903c512af59314d6cad8364b1b3ef02c31fad0359dfe4b3",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902010400_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 135239,
+   "sha256": "515607fa02e22c8345e4a830ace7b3805198df1f431290f9884c251a5d5baae3",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902010500_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 259592,
+   "sha256": "264a73375bd7b875675959d9a57ebed44231c0f8e23df77f21c3cf137b1fb669",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902010500_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 134231,
+   "sha256": "40912f3ff4b39146a41be6bd4a9aa59c932bd69d189f14a33023bc9d92369491",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902010600_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 258047,
+   "sha256": "25106c51a4cb8dae24a322520b5cdacb527cf6628994732c620127af221ac54e",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902010600_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 133797,
+   "sha256": "8860a6fa0ab7bf0906d3ec643de8d2c3292299dbd3282e0dd72705c929a0b16b",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902010700_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 255479,
+   "sha256": "74bf28f953ddaee801229247e3e169adf4a7ff602fae029cd0279ea4cae674f5",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902010700_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 134930,
+   "sha256": "6ba1b6dbb196a0c904c6d894574d8513b0b21f0961754fd7c89495606d894a60",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902010800_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 254385,
+   "sha256": "66c98e882211ce5edc630db130ada040bdc69542f9200d11a82c390cd3b70b13",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902010800_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 134516,
+   "sha256": "4e381e9acc3b20f2e223e7ac046b1d7d721fb742d1d9fb6045535a8810f11e7c",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902010900_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 254951,
+   "sha256": "fc59fdee9ff8116125c4a769d00d1db5413209260c6771a1250b5ca76c070a5b",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902010900_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 133280,
+   "sha256": "b53ed7ae9fe52c11cbc87c28dc0e3b99016eda6518b1ce06ad39190c8b06ea7c",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902011000_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 254284,
+   "sha256": "78a987fe09cd609bd5fdeb4691f3fa8506243ec8cafc55a4c68d2c158d9aaaff",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902011000_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 132242,
+   "sha256": "7a9de69cbb02f2217d1e1266d6bfe66caaad7e138d7cfd92aea961cfe22e3913",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902011100_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 254658,
+   "sha256": "f9f6629f624fb442557ae3698db6fb34dcd7d42544fc7c340f718fad0adc239b",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902011100_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 132318,
+   "sha256": "3164a8c6b3736f92703fd1222f5adc78dd4c810fbc9c55d72da66b0e15b962e6",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902011200_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 253598,
+   "sha256": "c5e2d493e20b6c10d3dd5b07d9503cb9d13a826300a0846f96dadc31a7807f68",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902011200_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 132446,
+   "sha256": "1f4f3dba3f44faa37330a589e58352548c6eee33383f667da0c77a2394b846de",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902011300_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 248205,
+   "sha256": "c0af2ac3e0af8e370e764aa26bd809a430914a00c63389fd5efe0cd8ae741392",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902011300_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 137158,
+   "sha256": "720110c518cf5bdb0294fb080b0ce9ea0191351ba830ac6670d594bc3ad56c51",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902011400_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 251258,
+   "sha256": "b87624c40986199f349a937cca840cf58a78f4f660c629e24aaf92daa6f9942b",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902011400_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 140625,
+   "sha256": "debe7462a3f2208f26c3837bcb340bbe8d1d82de3072ebaf883ae2bc8d1c1521",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902011500_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 252383,
+   "sha256": "7f7cee515dbe52fbc951ec66ead23054584df8bc5871ce25d8b6cfda73a1e266",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902011500_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 141796,
+   "sha256": "54a50b9c773123048ebfb25b989d8ad69f51dfde1e9aa02dd32ef4319dcd69c7",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902011600_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 254918,
+   "sha256": "ba393be46e1e06fcfa4e5eceb68cc0642e2baae2cfa38e0c622bba4ce7f26733",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902011600_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 143555,
+   "sha256": "5fb69cc3b37fc7955b007e1d8c5a80ae28e737627fbdc0cbb5eddd7e029baef8",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902011700_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 255628,
+   "sha256": "95100281f0482ea25ff572f51538b8f7a3586b1125bd01760b7f90528f56cfd7",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902011700_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 145700,
+   "sha256": "b8b487337a73e6bf361ea62f3588df5183775104fa214f10e9872281bacea2a2",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902011800_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 291809,
+   "sha256": "b7e21531ddcd109c2f14b19b04848d8adc9a51688fc20879908fa6d10f970851",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902011800_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 154400,
+   "sha256": "c4bb1a8d523adfeacb0480bc8725ab4bd63e503534359610827edea6c654d841",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902011900_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 247482,
+   "sha256": "c207c42ad6e4a72e70326a90147115e25126ad2015c979bda744649bdc32a4ef",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902011900_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 147437,
+   "sha256": "634ecdfc72067e46a4bbc73e5877ecac08b9fdb12b475610f6358c0a51192442",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902012000_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 249893,
+   "sha256": "144e32910ecb392e343e5128518228f7afc7338ae9b7f242df0c5fbfb2d00e10",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902012000_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 147362,
+   "sha256": "8afbfb94388e244a1106072fbecbb7cfcd21aff461d5b11c19ca9792ed358883",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902012100_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 247943,
+   "sha256": "f67aa6c749e05ce7d28548f68c16b6f7f622285d34aeb9b446ccd7517b38f6b0",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902012100_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 143542,
+   "sha256": "11eabe3ae476225e1a0d018793909b31f120d1b7ff4adf47530fa24e83464f8e",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902012200_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 247793,
+   "sha256": "a458603747fc4da8f5ef10df39faa87a70f2951481163694f735c14ec6d81c39",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902012200_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 139564,
+   "sha256": "9fc33abd55837b11d7506c53c1945874c4c686cc66e297828f98fbeedeb4a2d7",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902012300_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 248649,
+   "sha256": "ecff313e87dce860512e7bf025113029e1c5f39a9a63a3c777faf1692b142ef3",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902012300_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 142294,
+   "sha256": "36a3f254a3eb185e494a01f9a4f019efdc7fd6bca70a336af091c5c6e1489a5e",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902020000_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 245595,
+   "sha256": "f5228ee217ad901ac67b3fc875cab921a8a77b1c8da2dcf04ab37f5b3dd9b50e",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902020000_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 141677,
+   "sha256": "d845b8c758f87326c76818c101111dc0d8351bc81d1288cf377a4276095c9bb2",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902020100_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 244208,
+   "sha256": "1794045dfbe8dc83b2a4bd233d3eec799705eed8f421a4d4473245537e01ff48",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902020100_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 136595,
+   "sha256": "881a248be5f8a246d8c4db409d32598b0d0df93ef594d744fb897b817ea5ffa4",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902020200_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 243221,
+   "sha256": "3c9b1a1197f39b39f0f58c0024737f35b506beb2d10d2411d5cc185d27c17bd2",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902020200_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 132948,
+   "sha256": "651c79bd11c6fdfbabd7f5affdafafe5b61396d1e2dcf2ad44b072b827e46f9d",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902020300_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 242964,
+   "sha256": "7359d065e4a4eb9ec9660c63199942f322612b1b2f944595a00a864fe70fd70a",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902020300_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 134303,
+   "sha256": "17ccf095c5971ad8f97eed41506c5cf673ec650bc9c0e6fce08f0774efe052e4",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902020400_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 242736,
+   "sha256": "16ed366140b69b6c1e55db75f531fc96893940e71ff300518a3b600208a016e2",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902020400_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 135575,
+   "sha256": "a07706f367477161f319af85143efa344a16ad7cae47e00b5c7bd0b95c4bf810",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902020500_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 258231,
+   "sha256": "39c7383bb8a0d17793f6f59fcfd13a7f7d50e16806dfe221920b34ef77a26519",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902020500_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 144026,
+   "sha256": "f14484cc7a79a35eb276eff47c8e3fa593b57050d13ad9b775815c618f4d2066",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902020600_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 245343,
+   "sha256": "c57556c0b6b040d5c3b1d692327a05b9625b71f3848ebef0b168d4cb1e6b5f01",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902020600_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 142240,
+   "sha256": "1754890ed697bac27d17682afef10f6bc1e6704232c9cc3fd1dd1ffcc4e0182c",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902020700_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 247682,
+   "sha256": "ac5618b2d80ff4918080840bd496778385be6c2d87a535bef8fd210b584465b5",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902020700_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 142291,
+   "sha256": "fa683535a97ddbf2791142deae0ad81ca05026a5cd439b16da4e6cd7177b730e",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902020800_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 249681,
+   "sha256": "8df085c3aa194f90be79fe68af7bfd304b96f3d0419f3536e826e5381a6ce531",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902020800_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 140660,
+   "sha256": "d9679bf70902bb853208c23b61b38ad7024199bb65c83524f2d8e684ccf71814",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902020900_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 249709,
+   "sha256": "4c4f5746054d16607e60f5ab9814be9b701d9d411c8bf9b0ccda096ee16c8b7c",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902020900_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 139763,
+   "sha256": "1cca598f79d63b8de77f377f4cf951f63728a5e5ad9e98054c76b043c07bfe2d",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902021000_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 248608,
+   "sha256": "3b40ec97ddd8c04eccfc7b4b49f52145310dcef06ef0e6db66e83990580420d1",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902021000_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 139019,
+   "sha256": "f7ab0e08fb9af4508c754aeb4d7f44f2785e0157c0f7145a4eea48a559c9da8a",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902021100_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 254264,
+   "sha256": "afb083aac351cc748c6c24285879a33d20c838dd6dd10371d2c7653066bb0616",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902021100_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 141710,
+   "sha256": "74af3ecddd367602e676155ff66a3277606de35bc0ef8660c30831123b0c4e1a",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902021200_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 257974,
+   "sha256": "3e247f0b856492632bb8c2eddc290b93265d73b52ff8574db931dd81f9b1812f",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902021200_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 141482,
+   "sha256": "7824a3d38b4b13c7a68ba0424f296b66dd4a7436c57f347b2270c084c310d732",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902021300_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 258940,
+   "sha256": "33ac884faf851a5bf54ee6bc50ccd0a51dd8822724d8fe4678cbaa23374134ab",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902021300_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 142302,
+   "sha256": "7b6c302fd9279a6dcaf4ff2606322238510b7e6d5438de9e435321bed32c5009",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902021400_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 263816,
+   "sha256": "11ea006ef3456e2acd74a671a4fb909b2640fe427eac702ae3096c1a5f5fc69b",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902021400_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 146079,
+   "sha256": "5d8a6e6668b178fa344b06a191d63c314671d8862b57ce618c923e22553a7f73",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902021500_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 264069,
+   "sha256": "7460c27a2d0fc5d377d382b7fa096e5f49727cacd6ecb1e4050d03914e7b34c8",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902021500_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 148817,
+   "sha256": "156dd383eb716f5cce058996b62c9c551b3dc03bd2cb9255d8dcbe2241feca57",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902021600_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 263832,
+   "sha256": "66e6f662919b61629120e5067fe66186e1af469ad28994df759990c936071e38",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902021600_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 149236,
+   "sha256": "1721ed8999653685b19b6988aba441aa254de01c4f16c8b39d44320f85b6ae2e",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902021700_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 265180,
+   "sha256": "e70c84f8fc9f05ca507f55b1fdf1128efca8050de1007f9651bfc8544a26af14",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902021700_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 149630,
+   "sha256": "666ab1f7a30b7082789ca0547c3659c36b04751e3fa572ff5ec99a874e8ecf10",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902021800_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 262417,
+   "sha256": "e0e06635a95b073f0cee3336d760542d400030b5f3a73b02425743a6100168ff",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902021800_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 150828,
+   "sha256": "9fc4a8f91346ce355793529e03e22063ae11c065aab8752f28d9c66c76d7da62",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902021900_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 259631,
+   "sha256": "c2c6f098c1a3dbfd68768b237ee9b0b4775918dfa9c9dd2d78b87cbcffbd8426",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902021900_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 150849,
+   "sha256": "92cf2428b08af12a70b43dcb1f4560df35fa6905545c9a22f37ca439f84511d5",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902022000_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 261295,
+   "sha256": "a82fba2414d7f342238463e9abafcb1c09770a29d7faaf878d4690c6ee161dd1",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902022000_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 149328,
+   "sha256": "b54b72ff8facd8bd4f6a7da2acc1897b51b476d14124ab9a94d57aef33e5bd0d",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902022100_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 260317,
+   "sha256": "39439ffefff0872f87b0599a7604bd2588b4de23a6672c6273b10ba32b3fa11e",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902022100_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 150513,
+   "sha256": "1c0156c2addc3915816af6ec62d1ec21ff5d98376b8d497e3599b6dcb6c065bf",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902022200_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 261655,
+   "sha256": "2ae0928277a39baeeb4efd58fcb5206560e71bb8335ea3e6b3efa705b9d8a115",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902022200_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 149255,
+   "sha256": "cf6e58601b8ba0e671afaac6f03d1bd4b379beabf068b49eda9594b21b64a041",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902022300_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 284189,
+   "sha256": "c56cdf20acd87c6cd55023aa91b79281c091fcf7a9c4d6b57ffbe2e47c68e2ab",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902022300_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 150146,
+   "sha256": "2ffa8f8c046332536fe818fe22231401acb22764325e88804db64557241b2cb8",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902030000_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 261102,
+   "sha256": "41a9679a8518125e5bfacf3b04bcc718335d7ea47574e5117ce2960e2a272681",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902030000_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 142685,
+   "sha256": "1a106cacc568ef9e6bc0b0799648162d1dcb4054a7887498a166398dd29a8fe4",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902030100_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 259152,
+   "sha256": "557ca17b01daa5909430a481732f71eeb24b51321370524439cbcd3eff8162f1",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902030100_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 143457,
+   "sha256": "331fbf19f1af40f8f1988e4d80b07a7c76e4e2cc8fcacb8ed406bbf9d433fae8",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902030200_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 258450,
+   "sha256": "19134cf3f73cece78983955760825694ea83293f7079662b804907c300d03970",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902030200_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 142782,
+   "sha256": "135aafbbad6545a93140785e86dfc920fc66a169493370b6e77ec772362e37f1",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902030300_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 262457,
+   "sha256": "b0cc7bcdbb9fb66980e5c9dc21ee6888f2c9ff79f3125f19b743b20b10b65fec",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902030300_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 141739,
+   "sha256": "063b2c43acff2a32bb9887862dd75ebfb045d24e887b239c8b16d91a6b95f155",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902030400_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 257413,
+   "sha256": "1bc4fcea115f03f2bde7e644963673ae1c4ccf9cf05a3d31a1ceb34a947e90f8",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902030400_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 143023,
+   "sha256": "83fb50b852a136cf742e84db748ef0e0090f97ab35f69516d67febd3e6c50210",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902030500_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 260789,
+   "sha256": "e5e2cd4fb1f06f35b68a3cc867d3e92e168f4f020da64170b02f075c542e0f0e",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902030500_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 146498,
+   "sha256": "9d59445f2ee241634ecb3930c30abcf43a69d0999af8a34d31b69335527f2296",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902030600_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 252576,
+   "sha256": "78a1f684816127efb41b2f4bd5d16aa3395947bbd4704e012a5bc57dff50fc2c",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902030600_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 145179,
+   "sha256": "b9f4c20113ccd7423a55f808c6f889918704896bb419d9bf1a16c999554f8810",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902030700_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 253544,
+   "sha256": "3541656edc28d54c39b9f88f80564615deb99005e246a1372ce6d0ebe5dd29d0",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902030700_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 143193,
+   "sha256": "3f62b8bd6f9d4a60979a9f4364631e0e788946d6f2eed222ad7941165a40d862",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902030800_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 254270,
+   "sha256": "48f3710be23be80d7911e8bc93c40c3a3f0db4f188f10b510c47b45b61d6cfae",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902030800_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 141866,
+   "sha256": "d9c0e93030bdf9b5edbb332d6bca82e5d33eb62f174e5d4cdbbda39b95e5314d",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902030900_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 253704,
+   "sha256": "e72b6a65f5a5158541da09580c35ceecb2b97f95c58e48014f2006867597352e",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902030900_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 139517,
+   "sha256": "c70d83a277a9ac4ada9999d1b9824c52bdeda867ce0a755a54e94e8012e90d2b",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902031000_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 260484,
+   "sha256": "c4ece129f9ac47c42099b59a06792ef95668e8686850160f21b035c5d5fa090e",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902031000_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 138841,
+   "sha256": "b5c9459325304a4061f9e3201d1f5bbe65b842bdd01dacd7155f0d0cd683ebac",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902031100_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 262376,
+   "sha256": "e8bb56e4ccd2f272b41f07c1cd34398c902ae12f5f9acc9720c55bcd517d0136",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902031100_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 139158,
+   "sha256": "c18d345cfb4d5bc41983ea53958d42ab73ae33329bbe78f04b98bb391511dce7",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902031200_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 265256,
+   "sha256": "407c890381b8a5f950a48c28aec92e62f6b84cf7f4f9742a98212be58dd467bf",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902031200_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 138868,
+   "sha256": "568756808b157a47e04db94b5ede17ce9aa772dd37a14228cd2e2ff5eefd6604",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902031300_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 247816,
+   "sha256": "ffcbd810cbeec50d91d534e0f196cce3949f948d93fb68484003b593880b3835",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902031300_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 137825,
+   "sha256": "8067a8b3597c57499d8ba61a0847d49d56aa41f05702b9638b05d237e394cdbc",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902031400_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 262144,
+   "sha256": "87c444715e1c59d13c94cea14ae6dd69d389842dd14d0ede05ff8fc73b145b5c",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902031400_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 142167,
+   "sha256": "5a2e6926070e4221195007cfc5a6f5833b7732b2886fc3cbf2cf381556c40c49",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902031500_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 261679,
+   "sha256": "f367219836f1bfa3656644891c96f78e455bdc3c3768e2ba7c8ddcfed85df962",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902031500_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 146614,
+   "sha256": "2e4d0beee2f62e1406414fea1dea8292265b58bf38178700a9d209a20e18900a",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902031600_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 260781,
+   "sha256": "66f74f8094d9e85ff5a908f536bde20da7757e439d749516dfef8ded4fc90b12",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902031600_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 148688,
+   "sha256": "264565345eca0542db748ae9319d8cf36b115460b9761cd9ea412247dfc7858c",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902031700_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 256909,
+   "sha256": "990aa2e17a60c6c1a76486b10b4ddd0adcd7911a75f15af112022fc3b77b8633",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902031700_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 148142,
+   "sha256": "0b97dbdd68bca4579996b8f433f23ae7b8941acbf22a38c3393420b0747ee406",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902031800_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 257611,
+   "sha256": "9a9eba8237b207139f6c3c0105eb73bd7e89fab1d60b9902033c012e7729cc0e",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902031800_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 143635,
+   "sha256": "5e896790d23a5678d3d7f031b84d266314bbd07969dc3a83c1b6ef31cd45cb1b",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902031900_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 265504,
+   "sha256": "50a3286c469e75007fb7e6502a3ee8b9358b5fdae612b603b7cbf9521d22ce91",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902031900_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 145306,
+   "sha256": "c2b034327873f74dcccf6c6dfa492049f7f64fc78eeaeb742a4ffe193c6ee3c8",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902032000_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 258916,
+   "sha256": "21bef8d07900662e9b6efd2b5a3955fb425bce1f9db49c1823410e5aabeab071",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902032000_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 143783,
+   "sha256": "2a42e4fed1fd8914bd5c7d026b31b9d543684ae98eccb69db957cb9bb132fe19",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902032100_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 258325,
+   "sha256": "04607519d54425600762d0e9c1c1863611055a8769282cc2baebf6aa48fac9a8",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902032100_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 143769,
+   "sha256": "045b02fe7b7eca9f9e38ae943af0124013090ee8b7ba161c80aa68f9a0da3e55",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902032200_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 257214,
+   "sha256": "c60d54207ec47551567b1bbdbac1a65250491b97df1430f4c51d57626ff7be75",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902032200_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 139927,
+   "sha256": "e71d66c2210896ed6465050715721d76ceac22d2b79cdecd9580f2ea4efe6988",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902032300_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 262970,
+   "sha256": "a29cc77bebba5e231591924d504e1ca7106f54484891b62a33d5e9167c13c4da",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902032300_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 142132,
+   "sha256": "88fac05e551861dde524dbe510a35363e3be0ac914babf7a595da9374cd5cc1e",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902040000_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 260456,
+   "sha256": "81ad8c3abadfe433502f1b9ccb77d5fa22dfe6a24466edb95e2d102ac7de5864",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902040000_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 143539,
+   "sha256": "9c76e41ec585a87ca0b7152a7ba4959e9e8c64c74400a23d3253dfff99f163e0",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902040100_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 259834,
+   "sha256": "13ced4af190dd97509aab0433bd4956a313919db7277650ba17ed6fd2e206e8f",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902040100_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 147065,
+   "sha256": "3ea5ed7de21ee313ca3f579fc083d3c075bd9fb98def0c6d7d3a95db2f035f2a",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902040200_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 261260,
+   "sha256": "3e0c5065e372e4dc27e688c1e2fcd89035c2e8cdee36c8bc00bb639838f77a75",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902040200_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 141933,
+   "sha256": "049dd2711f9758b194256a370d0558e0b810c2e6b9e8194fb02157c6f8ec22fe",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902040300_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 260287,
+   "sha256": "cbc1d2e5a772907f7b7c6e371d8b4236bfa645e37c7a51b26acdf936351db1dc",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902040300_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 140617,
+   "sha256": "40c1444813eb7502f6f53c7b0a51af4ff4fce9b5ee807b0990bfd61c052560de",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902040400_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 260962,
+   "sha256": "c4cf577cc1027a78df39721c659d55472329e323afe284ea473f89bf2591dadf",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902040400_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 140843,
+   "sha256": "7863b73576357ce0c59d4d5b3b94b77a5725d7c2b0d2c75c61086e456815149b",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902040500_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 260865,
+   "sha256": "c26327afccf26b39627903ae4891cf7c007ddfaea5db4be11fe7edcfe3304ac9",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902040500_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 143070,
+   "sha256": "a35261145a65688c8e2bc22e9a85de8410734bfaf35413733ea7e9666242072e",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902040600_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 258766,
+   "sha256": "fe3861d37edea33238a53f2acd289410c8ac0753d9e3a82204cb24abd4b7a9d6",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902040600_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 143564,
+   "sha256": "d7dae09a00ec1ec3b957017fda48edaf82ec32d11b6ed5161f3787c235143480",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902040700_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 257877,
+   "sha256": "c25917ae2968c9384bf2abe0500636c5610a01bfa72ee6ae0f40aea694abf2b4",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902040700_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 139543,
+   "sha256": "bc15bd3a99d4db4a3f454e3ab2ee505b94606b14be6cf3e6b3c978732a978624",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902040800_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 251688,
+   "sha256": "d1925d8634cae5626148f866b1a36a06d2e5f75cdcafe21f4a9544d7931ed3ea",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902040800_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 135886,
+   "sha256": "1df789d0ae7ac36e33f5e1bf9beaa75aa43db97b8d5a0c38ab83ead3143f0c7d",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902040900_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 266202,
+   "sha256": "cce87fbd23de25a903333ec15329bc264d9ae89a924dbbe2643ef784e4248e8a",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902040900_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 138163,
+   "sha256": "79f9ed289e7aa6e2003de4eaa700605d39c10458ad9e374fdb54f02c9bee57ae",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902041000_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 262954,
+   "sha256": "9ffa3a85eb7a791b2ab4de0b44fa516c8495f17e246c26ae1f70d75cfea11457",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902041000_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 135912,
+   "sha256": "a89db1322750426e9bcb0561068c92f9e6a21e9bdbc362a6becf95d3c4fc793a",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902041100_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 260938,
+   "sha256": "9e273b44460a5a2a8510aa5534b6eb6d2bf0bf5ac87fc8e4a9a2cb6776a3fa42",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902041100_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 137952,
+   "sha256": "e56bb45b43858e814e02c7326493acaf1b3c3195da287e98af6532fc58c81b58",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902041200_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 266680,
+   "sha256": "3e4a5b4c2a00385f8e2a0f73822f8518c3423236efc54fc02c4e4e6b1d0acd31",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902041200_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 141789,
+   "sha256": "7f807eabdba31f6ec508f837a1e5bfdbf992046270bb2e47a8e859e71539f48f",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902041300_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 258536,
+   "sha256": "45ac09e6ba3be9ad160603e9520484a1e30ac380bd0734246153af57b7efe82a",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902041300_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 143925,
+   "sha256": "66716a78303b10cefaa91ff749e063fc460f11bbeed6be80680a0970985b76ae",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902041400_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 261608,
+   "sha256": "2606008cee1d5ebdaf2a8c9b6d892a4220c3f04628574928d0064599f5e92bd5",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902041400_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 146787,
+   "sha256": "7d26075b48bc838f08b6702a81beb968de8b3843bbae6cddeb9959c42dd67731",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902041500_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 263712,
+   "sha256": "a75b5c407aa4e16fe48ef58e60f19eee0a58bfa0288728506198de5a82d65c01",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902041500_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 150024,
+   "sha256": "edb78107c9217e80fbb978ca4241220d85ae5f28c5047e280f69e474e3d4051f",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902041600_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 272548,
+   "sha256": "dd07d98bcdc565c80a8d3db14a92737d6263f29567be001c7042e98e3553df84",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902041600_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 154041,
+   "sha256": "81a953e5f0f98e680a474e9d0db1df4b414bc19c6f97989cc0e91001e4039c1d",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902041700_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 268258,
+   "sha256": "fa99bd1d29759d935e41760b336db5c04b308902499cc1b3a772dc5209331f27",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902041700_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 154571,
+   "sha256": "934de4b8ba0ccc46b3031cca38783f0178e10e26bd5f580fe00446990173173c",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902041800_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 270277,
+   "sha256": "a38305f824ee42399ac7568caee3dd71a2768e4c232e9190c2e223f3d7ddc851",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902041800_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 152619,
+   "sha256": "d441456766dc7346e36673740931728d48f906d98d97d9301852769318bac6d6",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902041900_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 266372,
+   "sha256": "7a1f2a34dd89a8251b2496a852c615d22e2355ab115d03a76d3ab6561a127aa0",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902041900_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 154335,
+   "sha256": "89d47c8feada02f800e181c218cbfd87c19d2055fb971e9d0d5f7577df1252a5",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902042000_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 264277,
+   "sha256": "608ad99d32767a02809f98945aa0af815f9cf19c8265447bae4b733b99bcc116",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902042000_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 153545,
+   "sha256": "a485776330e76b4997f8f23b382e779f2391da54ab2d68af66dbefb0827b32f0",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902042100_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 275655,
+   "sha256": "d5c7712c2e8a22ad11c52d97a9e4887ca49564a63cbe504381fd7085ac6b06fd",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902042100_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 154090,
+   "sha256": "4b569665d8b6a0e100e6380230ac5113b8fd1a6e36487b22e869fe753a4497b8",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902042200_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 254571,
+   "sha256": "c166f6da881a84120aebf9c67131b11848701836c2538e0ff98dc0726f448d6c",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902042200_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 149016,
+   "sha256": "aa1ec17ecd633e0ced54f0debfd1b90dcaebb56fca0480bb33cf7837d0b18241",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902042300_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 254272,
+   "sha256": "04e3e56b7ef07677fc20f90b0a3d5dda8a38605e4bcb7578379d49961b0961e1",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902042300_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 145344,
+   "sha256": "d0b12c2ca60bd6c6dc2fb02a3ebe00222a99ec2882c979f1b8bc241a36d386e1",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902050000_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 254954,
+   "sha256": "9decb56e9e4947ac9526bcdca480f8a096c517c2c7ba7bb248269b0b3ac52445",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902050000_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 142135,
+   "sha256": "7893a7e81da4b7f8ee6a9b200d9d7bd63fbf8ae021a902e4a0903fc096ccb88b",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902050100_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 258400,
+   "sha256": "1c50e96594de8d6f2c0559985569f312fec2f173587e29f29f08cd917cc68a76",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902050100_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 143141,
+   "sha256": "fcb71c4bb906b35ed153c06be68c1697c81ed37b8189ce5acda9f1c4fd175393",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902050200_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 256844,
+   "sha256": "3771c7169c22d28786e88bf25f5705af16c79db107a1356c983dc1034e5647d6",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902050200_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 143116,
+   "sha256": "3e9d78a66928d4c7009e062ba7cfcda4f550312749f0f3178d1fd7ac65716988",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902050300_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 253455,
+   "sha256": "e1f16711b153ccb085d7e67812fe002f18e9fc9e19cf6fd25955fbefb6a7d65d",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902050300_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 142539,
+   "sha256": "ac285ec65c5e5d3d9783ad894030222cb3361d27aa330afbc48bebf908cc320e",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902050400_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 264398,
+   "sha256": "a11960baf503e43e94d0b2929ac1cf5989fb645e8e94ea9a4a3c935c1fc872ff",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902050400_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 144670,
+   "sha256": "fbf0ca3a2d898d76169d54e93e27c93d63958b636ba5003e717ceb9df1659f59",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902050500_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 251352,
+   "sha256": "33752fe675055cf230cf71ae02102a387dcdc1b8b2e1fb7416fd9b7c021d660e",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902050500_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 142847,
+   "sha256": "8e480fbf82fc9498cdab6f52ff6f0d2a9c1bb8b29ba110a68aec1d0503cb5080",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902050600_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 264692,
+   "sha256": "83d75716adcb079119aeea279b1183f8fb16fae82bd3f38c71e270f06e318732",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902050600_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 145971,
+   "sha256": "58159cc5abf6a475ee8f2b45bb06abdff667fb1bf583904d21f45697f4a6510f",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902050700_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 267333,
+   "sha256": "6980a7da29f778846912147d472c855c58a921a58b7ef3a70c10ab24b212e15f",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902050700_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 146832,
+   "sha256": "17dd2b5ddf1d866f7dc225d2d6cef2da8fde668b7d4e4a60d8f71c4fd3619309",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902050800_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 264776,
+   "sha256": "ad87ac6092ce86aa6b972b95040762b2e5b7612dc0e39833cb617b8223e4cfc0",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902050800_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 144967,
+   "sha256": "9456678228633c9d8cf546fdb040ea86326808e7096a4976e25ae262683a3c2a",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902050900_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 263471,
+   "sha256": "f2ed91de73762658940daaf029a556341f7ceb189c18f031d0a4db6651aeb7da",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902050900_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 144051,
+   "sha256": "8b7a78e9480aed7dc9d98e6ef5c7f5d77bbae17a09dc6ba0f753a25835ac7137",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902051000_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 260234,
+   "sha256": "90579f79e95aefe8fd664604d227873c4d18e1dc75f07938fa7210b6160edfb5",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902051000_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 142416,
+   "sha256": "e7e3a3e5d809f6edd409e3740a1f256240213cf78f883ef097c18619820962dc",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902051100_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 265294,
+   "sha256": "76e5590aca1f0162efca998f02ce0a31329d8b794277ac103a3e11e22c716c4f",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902051100_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 142174,
+   "sha256": "011f52ba438b08cd16f1583b94a81437dd521db6e8bc7dfaaaa8c5bc945c4458",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902051200_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 254729,
+   "sha256": "106ea044662b4e0ea68987a96a9bb2b98dd43dea1f94cc522ecb7e8a949bd1fb",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902051200_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 141669,
+   "sha256": "d88694e508ac81b8cea26150c05f6c413e1157828708b35a0010324f8a2da226",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902051300_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 256634,
+   "sha256": "29ace9c030db59b3ccdd91ab6643b73b3d488564aad20f9a56d3dab2cba76e50",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902051300_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 146285,
+   "sha256": "76e07ff8fe69fbd33c3010f6c40e9fd223887bffc5b91eea2112e147683a8cd9",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902051400_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 257971,
+   "sha256": "11df4bc67a04b8747d977e07625e0b439ef53ac008682bcf4a7daa5728a8d9a7",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902051400_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 147626,
+   "sha256": "cbf8d0609b08c020d8c2dddc742275d5eba181d7193073424157d4e762127ea3",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902051500_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 268032,
+   "sha256": "72895d46f93c4d08189964267f80216ce58597709b1c31453bb2c658011dc5fd",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902051500_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 150835,
+   "sha256": "d20bcb073c6850e384e21acc2f21442d071a744cf77ba01d61e00db0720269f3",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902051600_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 267579,
+   "sha256": "236395ca3e605f0cbd854d57540a11e83946900b2a1b54c391b4299054deaaec",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902051600_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 152183,
+   "sha256": "99f82daf433f09c82fab68a0e5c2942a9bd27e8a71c79cd3f1fb23355b5b37ed",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902051700_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 270509,
+   "sha256": "ece1b734b230d3f499abf1788a340ecd20721801e2d003a64d2c1acaa5841695",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902051700_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 153594,
+   "sha256": "5f77169bfe1cef0cad3c3b4babc83aa1d14aef54398b6edec7472bf3e6c34fae",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902051800_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 270019,
+   "sha256": "1daa8df05da3dc6dea6de491fab71baa12829ed8ab67992f84d79d67eed5a186",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902051800_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 153662,
+   "sha256": "af880b52593c4bb3904678597405d4431c1ddd54a922a83324c38bcb9b4e09f1",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902051900_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 253778,
+   "sha256": "586f12cab0f65d15f9cbfc7d4ad9d616a636f0ccc455edaf32d830c57589e7a3",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902051900_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 151175,
+   "sha256": "72597902392796af7f58f84c4137a8bbcfe7601a32481c7d009303eedc75f808",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902052000_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 257542,
+   "sha256": "82aa241810048c6cb20d22ad1a672403e3b0d70a6ccd9e02c691996dc0e02ced",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902052000_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 153312,
+   "sha256": "cef6d8fd54de236d37496007a374b5728c96ae2e4b89845b42b9e20816c0c53b",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902052100_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 254048,
+   "sha256": "b5d5f27d9a2533e37d4f525a01aa7e6778cedfd44bf93eef5441dad9a5434fdc",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902052100_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 150191,
+   "sha256": "fbfd114fb31d7e663b9600006e58305134f0cbcd7e227bd3a9d0b44856e6750d",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902052200_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 253048,
+   "sha256": "6c89ccfed9538a757b5a6d4a0a254dee23f53958666e65fe020147ee85c2a5f3",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902052200_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 147276,
+   "sha256": "b19ed63da415552895f9c7b81944cea0cbc31dc719ede77a8a736f22497807c0",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902052300_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 249699,
+   "sha256": "ec1e489dd1a9923c777a6d0d0aa3040cd55a86a06fcc2d35ba1c987b5a8cc16c",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902052300_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 143252,
+   "sha256": "084720abb262bbb250f9d233772f0bc1d7fea7517f093a3a73a7d57b8d69b951",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902060000_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 251198,
+   "sha256": "70672a24f9967f2078fec67ffcc002272f625245c1bc9e5a8d55b6962a5349aa",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902060000_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 143040,
+   "sha256": "2f2fe8306d50b4a6d7038bafe97d91b604e78a2859bd0854b58dbc27f3e46e7a",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902060100_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 251208,
+   "sha256": "cbf28aa2f33dd40531c4b41dfa74584968631d6a9bf3e26a86a001ba4d4bc2cd",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902060100_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 143552,
+   "sha256": "6edc1772e6d842be572f106ac34e557fabdc60c0bd0f8260eab09028230eab06",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902060200_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 253329,
+   "sha256": "3dbbd1e07233d26fbd9cb36a6c80066beb4b9dd99587323ad5cc0d4356dc6f9a",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902060200_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 142248,
+   "sha256": "346f978baea5fa2556e13df3894c6bb38cbb237db153a2dccf4345a395845253",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902060300_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 254276,
+   "sha256": "f33464f76980450299680d938045076252367774faa45a99ec9b03c819471229",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902060300_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 137642,
+   "sha256": "fffbf616dc6a4b091e9c86797db3e73398e28d361e1105f6309f3f45c369574d",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902060400_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 254088,
+   "sha256": "46a2b72f1fad24b239b77330b34b186e718e4ccb91c7a25460a05aeeffbea1cf",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902060400_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 138355,
+   "sha256": "966ffcf3c06adfeb445e3756c83018093ad0708e8eac994a7a056b36469bd9fa",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902060500_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 259339,
+   "sha256": "170cad784ee677f1fb2e64ef3fcf772de5925ef98ff07c2efa758ebc6c3fb48d",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902060500_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 139442,
+   "sha256": "3afcbd8f2a93a3cf70d6815f88190bc3115875b6fa78c2b9d70e486185e6c85a",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902060600_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 264240,
+   "sha256": "b429f823c0dc3ee6538d1ecee7253327a3a7aa400838042d391826b84661e06d",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902060600_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 140094,
+   "sha256": "e1650fd33d825a303dcd260556a2a34b8cf0e8e6adda446fb134329c3a4b8ed2",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902060700_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 259805,
+   "sha256": "865410036d662014cf10d9bcf826b6eb90980b905997fafc22d552fc2383f662",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902060700_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 138925,
+   "sha256": "bb1f4b951ebf28df45a6b4ef7948aa35dd7a73711b59f520917088a97e900c54",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902060800_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 264296,
+   "sha256": "62380228464abda3b7e19444b7d7d9ef7269d850659a2a05d9f11f45126dc9d2",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902060800_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 139118,
+   "sha256": "29c6b3899d897de692f4ecc130a55341b824dcf1add31c7759317ac3c64d62f0",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902060900_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 259672,
+   "sha256": "3939f7378782a08524838af0203c671325e957fe3ad8dd8f3a5cbcf11b88ec39",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902060900_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 140515,
+   "sha256": "6d14dbc10fc65898c9ec4300bb4ebcb9171176ba7c1865bd87369c776289345a",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902061000_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 262025,
+   "sha256": "62815a4073e09bec6dbeb8e435269bd96718a36595ff5d5ef9404b8f397710a5",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902061000_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 141579,
+   "sha256": "34faedd1d98bcf56c295b2526067a2eccd903bbba4b7da39f751451e83ba6e3c",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902061100_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 267665,
+   "sha256": "14a338f455787e69fd0a0c68c96406dbfe2e854d669d8f6790a032ea1eec0163",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902061100_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 143885,
+   "sha256": "1d7586498ca5e7870f68d96d5baaab91b579e56ab5f41084a294451f59f5046a",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902061200_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 258396,
+   "sha256": "51e5cd93196e204f1ffb2d8afb5f938fb762a369b6bc9b03cfc4838a44f60e7a",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902061200_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 144597,
+   "sha256": "191516318386de8b9872cf0ed99c1df36018b1d4cda81ad77d3834e440c247ca",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902061300_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 252994,
+   "sha256": "8cce564c1565287bca810f9374c682cb352b5932227a351051fb7498728f29e4",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902061300_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 146648,
+   "sha256": "8d2fdc87511f007f7d8c013df7237bd1eb819effab3db6f3fd03c0c10e861faa",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902061400_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 250563,
+   "sha256": "cd465a98343488aa8f80ee944832a361b299ae8f8aeb3158d009b8e9037c3224",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902061400_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 148229,
+   "sha256": "8d640450c50a0cba6a1a39a559783b6eb85d4dbeb00b6b1ba9d2ba32ece6ca95",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902061500_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 260946,
+   "sha256": "09c9fec6a878133e5f82c8c67fbd442d6bf15e5ddaeefe68e12a4f27d5217031",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902061500_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 152759,
+   "sha256": "de6038188236c0babe46b1737dfa678de9246f3afd047858c489c527edfb3d45",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902061600_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 261528,
+   "sha256": "cc7a849d36f9e1e155f049aa0525112984e6e9bdc26cf0dd96ba4a32722d3035",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902061600_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 154253,
+   "sha256": "007829ff8935dda2fe07be654c253c001af66c0a9e06a8b046e6b065b0821655",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902061700_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 255621,
+   "sha256": "c549d5b56367443fee77b1dfacf240ccb645dc3646e496df84692f01c9e6f40c",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902061700_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 154128,
+   "sha256": "cb29aaf1018f0fa1074d3632e87eb598b298990b76c3f1750420dfe00e5f9431",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902061800_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 269895,
+   "sha256": "c28a9291ac3084daf35d12e963352efb27e898d1b582afc639b042696deab08f",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902061800_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 157587,
+   "sha256": "255216a45177fd76894f8ba9c6e65d8f8e42da08d14540f68fc8c412f9de5512",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902061900_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 253274,
+   "sha256": "f2385f16c05917e6b121b8823e98bd6bf5802f747129a2049d49af8d64622eb2",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902061900_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 153411,
+   "sha256": "9cfce4b034764d73e13feec4b5e557b99cb885edeb380dbbb94a090f4625dc65",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902062000_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 253860,
+   "sha256": "790dda7ea6db3104e8676b702010f1ad956856a2003028c752a8f5022ecfef24",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902062000_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 154128,
+   "sha256": "dba7210daa7b5aaf5e7e5f8db1cd3ad6536298ec1118c976118bd6b3b66ab20c",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902062100_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 253436,
+   "sha256": "f57c15d608d12bd9cb79aff5668eddb40d93a8d43d96f6bf5de57b58096d2485",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902062100_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 153056,
+   "sha256": "23fcef9900d1dc5443a3f5e5e341c1c3349c3c2da9560c8760fa193940e2508a",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902062200_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 254802,
+   "sha256": "8266224d31c03368fd0adb786e09b12464c92304fbce6311ae8899f51c19f2ce",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902062200_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 151012,
+   "sha256": "6abc16db3fca26133f608d7f584271dd57f800f6d9c66e96bd200d6e9405c5f7",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902062300_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 252334,
+   "sha256": "43d5df74087b3766155663f7636cbe5600ffbf8048fa9e78d71c4538a1ca66ce",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902062300_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 146345,
+   "sha256": "cc21a719ade09d452d91e4eb9a61b860698244175ff97735bc92e801da1c4049",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902070000_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 252946,
+   "sha256": "e85b394a6c5850c1887ce3731450c223f949aedcaf5455025fd1008c2ddae54a",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902070000_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 143454,
+   "sha256": "c9a02ccd13ca5e56d950df5c71a5c549855a827a9e459bc59d60373a71be08ed",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902070100_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 253513,
+   "sha256": "9d193316f9a8338d12bfca7508e5e72aa0668e684af19a7e33c8556d309ed4d7",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902070100_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 142155,
+   "sha256": "5608e5b377459e7ca72efbe75b4be72e90ba0f06fc9a87fde860b1b3f762c115",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902070200_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 253710,
+   "sha256": "c383391b09b17717bb983b5c6c480927f4418c415832ffe1f50c49747f8270c5",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902070200_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 139949,
+   "sha256": "acf8b4f1b5673f360bbf4ebba3a3c87a0ce907bc585fcfdc878b1a8e8815a000",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902070300_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 252012,
+   "sha256": "dabd3bee88fbf67295a5696e51af11f58786768a762cb33b4c2d3d39c885389b",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902070300_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 140415,
+   "sha256": "5b4d7bcaba8f4677d2de0b6c41521740bf38da1aac47b12a4ef6999c7ca62655",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902070400_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 251619,
+   "sha256": "7009d72338a3cc217309d59ffe7cacd96876ebe6364b8cf738893cd20281aab4",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902070400_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 141659,
+   "sha256": "9f0f02557d7f41480cb0f4c5a5c89292d82301801aa1ea7f2e4ceaf20060053f",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902070500_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 262328,
+   "sha256": "4a7092d76491bbe19db2d736a9585b209dc5870e7bebd9ba4a9c181da0a9f849",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902070500_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 144561,
+   "sha256": "df1e642cf3c7f6ced3c313fcad4399b7a2e66d77c527ca98126a8eea86046422",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902070600_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 259452,
+   "sha256": "5b1f2d53528739cb3e621f09756a517a3ded62f043c64649d87843ff3ce5a81f",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902070600_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 144855,
+   "sha256": "71b2f8456db36bcc5fd278efe3f16fba33226ec437a9663184cdef756e008e51",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902070700_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 259508,
+   "sha256": "290e45c4016f48f870b06832f45c6372abb5c37d4da26c9a749e55d2ade141c3",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902070700_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 145226,
+   "sha256": "ed319c71c6ec44267a2b22cb6e01f7993e5e35df0d79d2d6763efeec1b610135",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902070800_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 258147,
+   "sha256": "a3db75a79bb2ae37c9ce279f61d4b269f2adbd3bd82b0a90f39eabce7b4405f0",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902070800_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 144134,
+   "sha256": "5fd59f0389cf8818e122abc45ca0f8a14ce0f58bff32dd4c95f13fb1220262e9",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902070900_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 257400,
+   "sha256": "9e1f6e014426df3a07d00eb98e0eccdbedc5e19ec4aad2eb1c6b194861623e53",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902070900_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 143344,
+   "sha256": "4c6cdebbc5ad035e1102d4a378caafb9c8363c704e6fc0967a28dd22f8fd2bc8",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902071000_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 255167,
+   "sha256": "3dcd013ef83cfb4b390c5ff87868deef6b6d9786c09a8a6af3727b06463a2d85",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902071000_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 141352,
+   "sha256": "c72a46c5fa64c318b4efd065e9107fcf6804745bb70ee8d45e6ae47682756b96",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902071100_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 254531,
+   "sha256": "732ab41f8143fc17cf09e37ab04192b5171ce9c8ac3b4e132e882dc06e66d61f",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902071100_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 142254,
+   "sha256": "75c031f7b1f8dea53a5e680d73525e8837b6f80d2e5194f89bc4a530ec46a80c",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902071200_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 254128,
+   "sha256": "5ce62b842ad3531eb162fa73292b673cd75357e62cf7190ccef943571390ea03",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902071200_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 143728,
+   "sha256": "94c5de3ae0b3ed9727efe681d93459e967738c519218a7f4d29996b0a4d86b82",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902071300_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 253715,
+   "sha256": "86b605571e2572dc261a248a32547aecd8fbcb4077309be8b19fec331061d9b3",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902071300_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 146621,
+   "sha256": "972e74771fe12f4c096935795579b5ec1d9829ce1f4f2be854ffd68f1b32b85d",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902071400_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 254953,
+   "sha256": "584dc5ccf19b16bff7029f593d0d605508b491947240f0ddbb18d08679ac3c7a",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902071400_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 149868,
+   "sha256": "b14b95ff0cf961b85897d75e4e4f33c9362616620682cca6b44a70928a99ee22",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902071500_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 260829,
+   "sha256": "2b5eccd14a887418a42e023f9d734cf5a9da919489e3fbeb211153d0b51eea89",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902071500_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 154331,
+   "sha256": "c9d601a85f01ddc7b7a0567a785926481d7865dd96b202c1dee235c755124a2e",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902071600_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 261657,
+   "sha256": "7dbe1d63abd54f9ea8c972ca6f85ae66421b166727fb66e180c7ef2aad55aa42",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902071600_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 156151,
+   "sha256": "df6d2a2c4921bac90ee4a52fec902b04c9ad8de002aca481ed69660586a483fe",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902071700_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 266818,
+   "sha256": "a6d22bd75ed742107bb873d256ad2f268032860317a22cf71dd3d4a71c925ab1",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902071700_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 158547,
+   "sha256": "484c10fe900c5178e4f5b225519c34793be6a882c73f5e4b033b043629ea434c",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902071800_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 273675,
+   "sha256": "c2ac449274f8b1162313f327094bb9b09954c8143dc5b35385ec99569f5c749f",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902071800_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 160430,
+   "sha256": "b38aa8a6c286d11637e5bbc275f32c196600d91f699242edfd26e2c03bddc4fa",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902071900_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 270387,
+   "sha256": "fdbdcaab7a4acab9143e03a856d51ddd49fbfd121c53b251e6b799dd0ab8b88d",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902071900_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 159651,
+   "sha256": "e0adc5db6bbe408974b030536e8da9222a224ff042469119398826012d7edbb8",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902072000_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 263264,
+   "sha256": "2b97bd539b66997903a93c13f9fcce141d9c0c2d0934562dc137037fac54fd65",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902072000_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 156496,
+   "sha256": "507188d7c76362e3b152e8bbc398eb03cbe908b0521dc58139bf1bb406607ec9",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902072100_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 259514,
+   "sha256": "4eceeb5f2b965a5ff5d408a9f3706fa8b5fcfe2b382540bbf78cedff6a5111e6",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902072100_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 153143,
+   "sha256": "774a9170361d637749b6467a10d8da7a534dc1e0f620c356639a8bb2b16f7d6d",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902072200_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 257668,
+   "sha256": "b4144b41873c81df41c2aec5a0805918bc384b32d1ccfc64fd6197cac11b5225",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902072200_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 147005,
+   "sha256": "25b40e60dde1e41f01a57c3b466ddc9a2736e7c71b6c42f5e2047052c8691d27",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902072300_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 261448,
+   "sha256": "2e2c7c732249ce0c816a4af087bfbaf541f60071e15dfcf971dcdf86d6305392",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902072300_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 148550,
+   "sha256": "d5d1a19fe666cd6222d1fec81342ac5f31bb4bb245ce4fba73201f5ef8e529de",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902080000_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 261094,
+   "sha256": "931716ed3dc98bb6f36fe994951d668f5bdedd3143dc0c9e0d591d080340c364",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902080000_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 147066,
+   "sha256": "14c57b3513a1a196bff07ac7a5a47971cca1dc26b842f50a52b4083ba6098c61",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902080100_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 271949,
+   "sha256": "9e9f9abe6ee89f92d31d4b9d7596da2706f1c7985f47b9cb85c16e9bd394e1f8",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902080100_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 148136,
+   "sha256": "7ee6cf96c9f8be16854cf40aa2aff69a7a50734e7617a5033d476f9911ad6e87",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902080200_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 268896,
+   "sha256": "0beb4ebadf5c4d8a03a49a8d010431d6e37fc959414f4cd762dd1bb39ed2c244",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902080200_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 147615,
+   "sha256": "b146c43c773341516c3ca7d6fd32acf8e2405b6ee67ed06e7f9ff86ee1e7d807",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902080300_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 267978,
+   "sha256": "b7dca4f9b838ae5aacd49882b6cea7e98998ea4ba7b33049110561b667d47557",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902080300_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 148731,
+   "sha256": "cf462a46d33ffd99394169eb7ac6759861ed677dc8ff86ce18542563c84aa09d",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902080400_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 276615,
+   "sha256": "f78da0bdb9c78cd29952c86640d437c6ca58b3d330d3f6ffb11b5be8aa3741d5",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902080400_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 150437,
+   "sha256": "cca30f55ba95ad823c53553cbbc6365957f1182bea5a6aaf459dfe76856ed160",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902080500_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 275744,
+   "sha256": "de201bae095368f2aed99646fa243ce2e4736d3fdcf5af350a836035197404a6",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902080500_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 150799,
+   "sha256": "4ef0fd60e61d51f3f2f5dff90bdaee77c5922689d70de6f552788f50afdd8070",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902080600_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 276586,
+   "sha256": "46959728294552a002859131ba1e80764a62ccf30233930915ed8d212e2599ef",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902080600_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 149623,
+   "sha256": "0acb9a1e9827ff47fc9afc87188eac9316bfa54ae9a089365995f847ea23278e",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902080700_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 277102,
+   "sha256": "40062792b43f421136f737d193ea677063156e6724571e54f0f55170cffe362e",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902080700_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 149050,
+   "sha256": "e992d5cbaa59a90dc1fed6fe2bd63a90f7214c010f5eea6cd1060e6a8c77ebb6",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902080800_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 273391,
+   "sha256": "8dbb43f33e9fcce586cf360453657ffb52dc975e2189e5d79a960ce8838b1f9d",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902080800_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 148426,
+   "sha256": "6262cd803dfa03bcc179f63830762335f15b1ee021ad4bb4fd170678977a44c5",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902080900_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 272712,
+   "sha256": "16040d3861d9747fe350d87b64c22667911a49773a22b1a96ee8c12114714def",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902080900_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 149264,
+   "sha256": "34de0ff11b9db89370c5d2c68206c1eea82aa68f24200b3a1e99e71f6758f2d1",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902081000_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 271628,
+   "sha256": "2b060d608ac771df7b70c05a16e735c6458072bd0d2932ee99366cc335dc5028",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902081000_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 150013,
+   "sha256": "05f43d480c7c0edd460f11ab2b26a6c93fdb717cbc43021cde407bd8ad3ce515",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902081100_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 275806,
+   "sha256": "9ee53d6d8e90a400c6e89c2c8f8f4796cec552fb770098b6b1169331dbbdf0b2",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902081100_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 150175,
+   "sha256": "f4842723e97ebdc609f4e75712e8cf5cc00c92ed3cec495530807aeccfc840f0",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902081200_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 269078,
+   "sha256": "77becb5c54f8a82352d13955e04d2471dc6aaf7afe11867077e91d6f585503ca",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902081200_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 148343,
+   "sha256": "03885969de40bf367012f4800bfb064913ba43ad85eefe22ec299df6d14c523f",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902081300_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 271662,
+   "sha256": "9a5962a3638902c49e1907a5110814a7e8d51842b487af358000bd1e19fbd3c3",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902081300_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 149831,
+   "sha256": "29009a51bd281f5d087db6fc59d1a67ffb2a75a3ec8c30064e4a0ef234f94493",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902081400_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 271595,
+   "sha256": "318e06179e1ba45b5bad491c017694e614256a1f828efbacb6ff44d2579b388d",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902081400_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 148898,
+   "sha256": "9d283ee638ff4dc7c13d4089a7ae9d89a978ab3d2330995628e1a2f622b02a7b",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902081500_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 278670,
+   "sha256": "84ab9b99b1a62b50518ed625c594293aa9e7ea94f62116dace550d1b365823e7",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902081500_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 149280,
+   "sha256": "8ebccb61cacb40de449822f5adbab163dfe951e890e0bb301f4882aca7300ef0",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902081600_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 282301,
+   "sha256": "748ee8ec6b548b0f7c14d07f09a8abd9fa80661211d546da10d2bfe0bdb789d5",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902081600_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 153732,
+   "sha256": "98355cbec9092c0a762b5c7e157684cb62308ae66757d0e655043f5467999abf",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902081700_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 280479,
+   "sha256": "dd37188c8b48948f24dff64afef6b1ac4e716feb9a380c307e63789d20aa8bfa",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902081700_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 154240,
+   "sha256": "87cef0e0375e9b1a8b41eb76796d3e35776f37aceefe729b3ab4712ed75daa21",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902081800_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 280110,
+   "sha256": "fd29e3570e143ea89950ab5ef7c5e3c80e557d94cc66ae854d7e7bb5f9d332db",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902081800_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 154869,
+   "sha256": "b7eba2e939d17156298e7853eef72874bd00f547c18f54d6f9f7dabf9f257803",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902081900_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 276223,
+   "sha256": "d80a963a9ac8e65c6f6236f01eaf9988f1ca4e717e3ca7598b35050d4492fdab",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902081900_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 152945,
+   "sha256": "ea406a801c64610994842d0ea678cac60bbbc6fb0352ee47c076243de7fa1578",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902082000_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 277142,
+   "sha256": "2fc3f2d8795b43003ea31e9e4ff76f8f1e6339d9ef0c19064d4902a6937ff60e",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902082000_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 154374,
+   "sha256": "ecff3b289ec70ad06e9fba28ebe02d464d9ab1ffc741db4c769bc84aa1b2fdad",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902082100_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 269954,
+   "sha256": "bd5e6d1f887be1f72061e302a76e5d473ea669226690e637e551a3557ef6e6b6",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902082100_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 153800,
+   "sha256": "f7d4b582def50bf9dac16d659b432977cd032d22a730cb0b8d821b65be20a5c3",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902082200_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 263468,
+   "sha256": "1258f210dd5fb50fa27e3e537175ec38197149b4a1c365ea549afde28cb11dd5",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902082200_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 149999,
+   "sha256": "c32ce76a9d184c466fd292c552b13dd4eaabbe04ac1665ceb0de1efc82f76634",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "hfr/201902082300_hfr_usegc_2km_rtv_uwls_SIO.nc": {
+   "bytes": 262658,
+   "sha256": "8985eaabf4f217799db8017668a921f7afb1c20764a8e7a6480363b1099ff133",
+   "res": "2km",
+   "provider": "SIO"
+  },
+  "hfr/201902082300_hfr_usegc_6km_rtv_uwls_SIO.nc": {
+   "bytes": 148560,
+   "sha256": "cdfd10da7c10dfb7b1696828ec67c1f882c2c64b973f9967d9ad61c5ea2782a7",
+   "res": "6km",
+   "provider": "SIO"
+  },
+  "drifter_hourly_20190201_08.csv": {
+   "bytes": 18557,
+   "sha256": "75adcf01a027b0ba65a6f43c7e3940e9e5d5d786543ee2c0c9ea9ed146766863"
+  },
+  "manifest.json": {
+   "bytes": 66924,
+   "sha256": "9c200bc03ce4b3d13798f2184ab3583641867977d830bb85f4f11b96d00b1b9f"
+  }
+ },
+ "drifter_hourly": {
+  "file": "drifter_hourly_20190201_08.csv",
+  "url": "https://osmc.noaa.gov/erddap/tabledap/drifter_hourly_qc.csv?ID,time,latitude,longitude,ve,vn,err_lat,err_lon,drogue_lost_date&time>=2019-02-01T00:00:00Z&time<2019-02-09T00:00:00Z&latitude>=24.79&latitude<=26.9&longitude>=-80.6&longitude<=-79.2",
+  "rows": 169,
+  "sha256": "75adcf01a027b0ba65a6f43c7e3940e9e5d5d786543ee2c0c9ea9ed146766863"
+ }
+}

@@ -1,0 +1,6242 @@
+{
+ "constants": {
+  "c_det": 0.2,
+  "sigma_n": 0.02,
+  "rho": 0.9,
+  "eps": 0.1,
+  "c_where_real_equals_rho": 0.22563103131089202,
+  "c_where_real_equals_eps": 0.174368968689108
+ },
+ "source_audit": [
+  {
+   "file": "src/env/usv.py",
+   "line": 44,
+   "pattern": "np\\.random\\.normal\\(0,\\s*(noise_std|sigma)",
+   "text": "c_obs = c + np.random.normal(0, noise_std)"
+  },
+  {
+   "file": "src/methods/add_slick.py",
+   "line": 54,
+   "pattern": "P_HIT0",
+   "text": "P_HIT0 = 0.9"
+  },
+  {
+   "file": "src/methods/add_slick.py",
+   "line": 55,
+   "pattern": "P_MISS0",
+   "text": "P_MISS0 = 0.1"
+  },
+  {
+   "file": "src/methods/add_slick.py",
+   "line": 58,
+   "pattern": "P_HIT0",
+   "text": "# samples needed to stop is log(M / STOP_DELTA) / KL(P_HIT0 || P_MISS0), i.e."
+  },
+  {
+   "file": "src/methods/add_slick.py",
+   "line": 250,
+   "pattern": "P_HIT0",
+   "text": "kl = P_HIT0 * np.log(P_HIT0 / P_MISS0) + \\"
+  },
+  {
+   "file": "src/methods/add_slick.py",
+   "line": 251,
+   "pattern": "P_HIT0",
+   "text": "(1.0 - P_HIT0) * np.log((1.0 - P_HIT0) / (1.0 - P_MISS0))"
+  },
+  {
+   "file": "src/methods/add_slick.py",
+   "line": 308,
+   "pattern": ">\\s*self\\.c_det",
+   "text": "hit = c_obs > self.c_det"
+  },
+  {
+   "file": "src/methods/add_slick.py",
+   "line": 315,
+   "pattern": "P_HIT0",
+   "text": "ll = np.log(np.where(pred == hit, P_HIT0, P_MISS0))"
+  },
+  {
+   "file": "src/methods/add_slick.py",
+   "line": 374,
+   "pattern": "P_HIT0",
+   "text": "ll = np.where(pred == hit, np.log(P_HIT0), np.log(P_MISS0))"
+  },
+  {
+   "file": "src/methods/add_slick.py",
+   "line": 587,
+   "pattern": ">\\s*self\\.c_det",
+   "text": "if _c > self.c_det)"
+  },
+  {
+   "file": "src/methods/add_slick.py",
+   "line": 641,
+   "pattern": ">\\s*self\\.c_det",
+   "text": "hit = bool(c > self.c_det)"
+  },
+  {
+   "file": "src/methods/add_slick.py",
+   "line": 860,
+   "pattern": ">\\s*self\\.c_det",
+   "text": "f\"last={[(round(q[0]), round(q[1]), int(q[3] > self.c_det)) for q in self.sample_log[-3:]]}\")"
+  },
+  {
+   "file": "experiments/check_paper_numbers.py",
+   "line": 335,
+   "pattern": "P_HIT0",
+   "text": "'P_HIT0': r'P_HIT0 = ([0-9.]+)', 'P_MISS0': r'P_MISS0 = ([0-9.]+)',"
+  },
+  {
+   "file": "experiments/check_paper_numbers.py",
+   "line": 404,
+   "pattern": "P_HIT0",
+   "text": "rho, eps = grab('P_HIT0'), grab('P_MISS0')"
+  },
+  {
+   "file": "experiments/probe_detector_consistency.py",
+   "line": 3,
+   "pattern": ">\\s*c_det",
+   "text": "Section 2.4 generates z_i = 1[C_hat(p_i, t_i) + eps > c_det] with eps ~ N(0, sigma_n^2),"
+  },
+  {
+   "file": "experiments/probe_detector_consistency.py",
+   "line": 66,
+   "pattern": "P_HIT0",
+   "text": "from src.methods.add_slick import P_HIT0, P_MISS0  # noqa: E402"
+  },
+  {
+   "file": "experiments/probe_detector_consistency.py",
+   "line": 80,
+   "pattern": ">\\s*c_det",
+   "text": "oil = C > c_det"
+  },
+  {
+   "file": "experiments/probe_detector_consistency.py",
+   "line": 102,
+   "pattern": ">\\s*c_det",
+   "text": "z = c_obs > c_det"
+  },
+  {
+   "file": "experiments/probe_detector_consistency.py",
+   "line": 103,
+   "pattern": ">\\s*c_det",
+   "text": "mc_inside = float(z[c_true > c_det].mean()) if (c_true > c_det).any() else float(\"nan\")"
+  },
+  {
+   "file": "experiments/probe_detector_consistency.py",
+   "line": 105,
+   "pattern": ">\\s*c_det",
+   "text": "mc_inside_share = float((c_true > c_det).mean())"
+  },
+  {
+   "file": "experiments/probe_detector_consistency.py",
+   "line": 127,
+   "pattern": "P_HIT0",
+   "text": "\"assumed_rho\": P_HIT0, \"assumed_eps\": P_MISS0,"
+  },
+  {
+   "file": "experiments/probe_detector_consistency_v2.py",
+   "line": 8,
+   "pattern": ">\\s*c_det",
+   "text": "* the generator is z = 1[C(x,y,t) + N(0, sigma_n) > c_det], i.e. the detection"
+  },
+  {
+   "file": "experiments/probe_detector_consistency_v2.py",
+   "line": 99,
+   "pattern": "bernoulli",
+   "text": "r\">\\s*self\\.c_det\", r\">\\s*c_det\", r\"c_det\\s*:\", r\"bernoulli\","
+  },
+  {
+   "file": "experiments/probe_detector_consistency_v2.py",
+   "line": 100,
+   "pattern": "P_HIT0",
+   "text": "r\"rng\\.random\\(\", r\"P_HIT0\", r\"P_MISS0\"]"
+  },
+  {
+   "file": "experiments/probe_likelihood_replay.py",
+   "line": 40,
+   "pattern": "P_HIT0",
+   "text": "from src.methods.add_slick import P_HIT0, P_MISS0, _lattice  # noqa: E402"
+  },
+  {
+   "file": "experiments/probe_likelihood_replay.py",
+   "line": 150,
+   "pattern": "P_HIT0",
+   "text": "models = {\"fixed\": (P_HIT0, P_MISS0), \"matched\": (0.9804, 0.0016),"
+  },
+  {
+   "file": "experiments/probe_separability.py",
+   "line": 93,
+   "pattern": "rng\\.random\\(",
+   "text": "noise = rng.random(n)"
+  },
+  {
+   "file": "experiments/run_real_field.py",
+   "line": 285,
+   "pattern": "rng\\.random\\(",
+   "text": "drop = rng.random((by, bx)) < 0.15"
+  },
+  {
+   "file": "experiments/theory_budget_derived.py",
+   "line": 43,
+   "pattern": "P_HIT0",
+   "text": "p_hit = const('P_HIT0', src)"
+  },
+  {
+   "file": "experiments/theory_budget_derived.py",
+   "line": 44,
+   "pattern": "P_MISS0",
+   "text": "p_miss = const('P_MISS0', src)"
+  }
+ ],
+ "controlled": {
+  "S1_s0_t0": {
+   "shares": {
+    "inside": 0.068,
+    "inside_below_assumed_rho": 0.0031,
+    "outside_above_assumed_eps": 0.006
+   },
+   "kl_area_mean": 0.10539500783092619,
+   "real_miss_rate": 0.01379528459125201,
+   "real_fa_rate": 0.0022405437034082208,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.006799999999999999,
+     "fa": 0.0932
+    },
+    "real_area": {
+     "miss": 0.0009380793522051374,
+     "fa": 0.0020881867315764614
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8823,
+     "area_share": 0.8823,
+     "p_measured": 0.0,
+     "p_analytic": 2.2963668969884534e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 243,
+     "area_share": 0.0243,
+     "p_measured": 0.0,
+     "p_analytic": 8.652538195189723e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 194,
+     "area_share": 0.0194,
+     "p_measured": 0.0,
+     "p_analytic": 0.0004682540077398432,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 60,
+     "area_share": 0.006,
+     "p_measured": 0.36666666666666664,
+     "p_analytic": 0.3048389133265538,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 31,
+     "area_share": 0.0031,
+     "p_measured": 0.6774193548387096,
+     "p_analytic": 0.7532082561097196,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 102,
+     "area_share": 0.0102,
+     "p_measured": 0.9901960784313726,
+     "p_analytic": 0.9984534587974259,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 195,
+     "area_share": 0.0195,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 352,
+     "area_share": 0.0352,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S1_s0_t300": {
+   "shares": {
+    "inside": 0.068,
+    "inside_below_assumed_rho": 0.0031,
+    "outside_above_assumed_eps": 0.006
+   },
+   "kl_area_mean": 0.10539500783092619,
+   "real_miss_rate": 0.01379528459125201,
+   "real_fa_rate": 0.0022405437034082208,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.006799999999999999,
+     "fa": 0.0932
+    },
+    "real_area": {
+     "miss": 0.0009380793522051374,
+     "fa": 0.0020881867315764614
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8823,
+     "area_share": 0.8823,
+     "p_measured": 0.0,
+     "p_analytic": 1.9241821058150833e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 243,
+     "area_share": 0.0243,
+     "p_measured": 0.0,
+     "p_analytic": 8.652538195189723e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 194,
+     "area_share": 0.0194,
+     "p_measured": 0.0,
+     "p_analytic": 0.0004682540077398432,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 60,
+     "area_share": 0.006,
+     "p_measured": 0.23333333333333334,
+     "p_analytic": 0.3048389133265528,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 31,
+     "area_share": 0.0031,
+     "p_measured": 0.8709677419354839,
+     "p_analytic": 0.7532082561097196,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 102,
+     "area_share": 0.0102,
+     "p_measured": 0.9901960784313726,
+     "p_analytic": 0.9984534587974259,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 195,
+     "area_share": 0.0195,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 352,
+     "area_share": 0.0352,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S1_s0_t600": {
+   "shares": {
+    "inside": 0.068,
+    "inside_below_assumed_rho": 0.0031,
+    "outside_above_assumed_eps": 0.006
+   },
+   "kl_area_mean": 0.10539500783092619,
+   "real_miss_rate": 0.01379528459125201,
+   "real_fa_rate": 0.0022405437034082208,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.006799999999999999,
+     "fa": 0.0932
+    },
+    "real_area": {
+     "miss": 0.0009380793522051374,
+     "fa": 0.0020881867315764614
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8823,
+     "area_share": 0.8823,
+     "p_measured": 0.0,
+     "p_analytic": 2.15219924845226e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 243,
+     "area_share": 0.0243,
+     "p_measured": 0.0,
+     "p_analytic": 8.652538195189723e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 194,
+     "area_share": 0.0194,
+     "p_measured": 0.010309278350515464,
+     "p_analytic": 0.0004682540077398432,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 60,
+     "area_share": 0.006,
+     "p_measured": 0.31666666666666665,
+     "p_analytic": 0.3048389133265533,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 31,
+     "area_share": 0.0031,
+     "p_measured": 0.8709677419354839,
+     "p_analytic": 0.7532082561097192,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 102,
+     "area_share": 0.0102,
+     "p_measured": 0.9705882352941176,
+     "p_analytic": 0.9984534587974259,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 195,
+     "area_share": 0.0195,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 352,
+     "area_share": 0.0352,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S1_s0_t900": {
+   "shares": {
+    "inside": 0.068,
+    "inside_below_assumed_rho": 0.0031,
+    "outside_above_assumed_eps": 0.006
+   },
+   "kl_area_mean": 0.10539500783092619,
+   "real_miss_rate": 0.01379528459125201,
+   "real_fa_rate": 0.0022405437034082208,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.006799999999999999,
+     "fa": 0.0932
+    },
+    "real_area": {
+     "miss": 0.0009380793522051374,
+     "fa": 0.0020881867315764614
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8823,
+     "area_share": 0.8823,
+     "p_measured": 0.0,
+     "p_analytic": 3.240407610120067e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 243,
+     "area_share": 0.0243,
+     "p_measured": 0.0,
+     "p_analytic": 8.652538195189723e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 194,
+     "area_share": 0.0194,
+     "p_measured": 0.005154639175257732,
+     "p_analytic": 0.00046825400773984564,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 60,
+     "area_share": 0.006,
+     "p_measured": 0.21666666666666667,
+     "p_analytic": 0.3048389133265533,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 31,
+     "area_share": 0.0031,
+     "p_measured": 0.8064516129032258,
+     "p_analytic": 0.7532082561097192,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 102,
+     "area_share": 0.0102,
+     "p_measured": 1.0,
+     "p_analytic": 0.9984534587974259,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 195,
+     "area_share": 0.0195,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 352,
+     "area_share": 0.0352,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S1_s1_t0": {
+   "shares": {
+    "inside": 0.068,
+    "inside_below_assumed_rho": 0.0031,
+    "outside_above_assumed_eps": 0.006
+   },
+   "kl_area_mean": 0.10539500783092619,
+   "real_miss_rate": 0.01379528459125201,
+   "real_fa_rate": 0.0022405437034082208,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.006799999999999999,
+     "fa": 0.0932
+    },
+    "real_area": {
+     "miss": 0.0009380793522051374,
+     "fa": 0.0020881867315764614
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8823,
+     "area_share": 0.8823,
+     "p_measured": 0.0,
+     "p_analytic": 2.5109103828310117e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 243,
+     "area_share": 0.0243,
+     "p_measured": 0.0,
+     "p_analytic": 8.652538195189723e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 194,
+     "area_share": 0.0194,
+     "p_measured": 0.010309278350515464,
+     "p_analytic": 0.00046825400773984564,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 60,
+     "area_share": 0.006,
+     "p_measured": 0.2833333333333333,
+     "p_analytic": 0.3048389133265533,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 31,
+     "area_share": 0.0031,
+     "p_measured": 0.8064516129032258,
+     "p_analytic": 0.7532082561097201,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 102,
+     "area_share": 0.0102,
+     "p_measured": 1.0,
+     "p_analytic": 0.9984534587974259,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 195,
+     "area_share": 0.0195,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 352,
+     "area_share": 0.0352,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S1_s1_t300": {
+   "shares": {
+    "inside": 0.068,
+    "inside_below_assumed_rho": 0.0031,
+    "outside_above_assumed_eps": 0.006
+   },
+   "kl_area_mean": 0.10539500783092619,
+   "real_miss_rate": 0.01379528459125201,
+   "real_fa_rate": 0.0022405437034082208,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.006799999999999999,
+     "fa": 0.0932
+    },
+    "real_area": {
+     "miss": 0.0009380793522051374,
+     "fa": 0.0020881867315764614
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8823,
+     "area_share": 0.8823,
+     "p_measured": 0.0,
+     "p_analytic": 1.7628423463223219e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 243,
+     "area_share": 0.0243,
+     "p_measured": 0.0,
+     "p_analytic": 8.652538195189723e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 194,
+     "area_share": 0.0194,
+     "p_measured": 0.0,
+     "p_analytic": 0.0004682540077398432,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 60,
+     "area_share": 0.006,
+     "p_measured": 0.26666666666666666,
+     "p_analytic": 0.3048389133265528,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 31,
+     "area_share": 0.0031,
+     "p_measured": 0.6451612903225806,
+     "p_analytic": 0.7532082561097192,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 102,
+     "area_share": 0.0102,
+     "p_measured": 1.0,
+     "p_analytic": 0.9984534587974259,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 195,
+     "area_share": 0.0195,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 352,
+     "area_share": 0.0352,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S1_s1_t600": {
+   "shares": {
+    "inside": 0.068,
+    "inside_below_assumed_rho": 0.0031,
+    "outside_above_assumed_eps": 0.006
+   },
+   "kl_area_mean": 0.10539500783092619,
+   "real_miss_rate": 0.01379528459125201,
+   "real_fa_rate": 0.0022405437034082208,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.006799999999999999,
+     "fa": 0.0932
+    },
+    "real_area": {
+     "miss": 0.0009380793522051374,
+     "fa": 0.0020881867315764614
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8823,
+     "area_share": 0.8823,
+     "p_measured": 0.0,
+     "p_analytic": 1.9822312914077595e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 243,
+     "area_share": 0.0243,
+     "p_measured": 0.0,
+     "p_analytic": 8.652538195189723e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 194,
+     "area_share": 0.0194,
+     "p_measured": 0.005154639175257732,
+     "p_analytic": 0.0004682540077398432,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 60,
+     "area_share": 0.006,
+     "p_measured": 0.21666666666666667,
+     "p_analytic": 0.3048389133265533,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 31,
+     "area_share": 0.0031,
+     "p_measured": 0.6774193548387096,
+     "p_analytic": 0.7532082561097196,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 102,
+     "area_share": 0.0102,
+     "p_measured": 0.9705882352941176,
+     "p_analytic": 0.9984534587974259,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 195,
+     "area_share": 0.0195,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 352,
+     "area_share": 0.0352,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S1_s1_t900": {
+   "shares": {
+    "inside": 0.068,
+    "inside_below_assumed_rho": 0.0031,
+    "outside_above_assumed_eps": 0.006
+   },
+   "kl_area_mean": 0.10539500783092619,
+   "real_miss_rate": 0.01379528459125201,
+   "real_fa_rate": 0.0022405437034082208,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.006799999999999999,
+     "fa": 0.0932
+    },
+    "real_area": {
+     "miss": 0.0009380793522051374,
+     "fa": 0.0020881867315764614
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8823,
+     "area_share": 0.8823,
+     "p_measured": 0.0,
+     "p_analytic": 1.9109841623392083e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 243,
+     "area_share": 0.0243,
+     "p_measured": 0.0,
+     "p_analytic": 8.652538195189723e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 194,
+     "area_share": 0.0194,
+     "p_measured": 0.005154639175257732,
+     "p_analytic": 0.0004682540077398432,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 60,
+     "area_share": 0.006,
+     "p_measured": 0.23333333333333334,
+     "p_analytic": 0.3048389133265538,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 31,
+     "area_share": 0.0031,
+     "p_measured": 0.7096774193548387,
+     "p_analytic": 0.7532082561097196,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 102,
+     "area_share": 0.0102,
+     "p_measured": 0.9705882352941176,
+     "p_analytic": 0.9984534587974259,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 195,
+     "area_share": 0.0195,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 352,
+     "area_share": 0.0352,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S1_s2_t0": {
+   "shares": {
+    "inside": 0.068,
+    "inside_below_assumed_rho": 0.0031,
+    "outside_above_assumed_eps": 0.006
+   },
+   "kl_area_mean": 0.10539500783092619,
+   "real_miss_rate": 0.01379528459125201,
+   "real_fa_rate": 0.0022405437034082208,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.006799999999999999,
+     "fa": 0.0932
+    },
+    "real_area": {
+     "miss": 0.0009380793522051374,
+     "fa": 0.0020881867315764614
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8823,
+     "area_share": 0.8823,
+     "p_measured": 0.0,
+     "p_analytic": 2.0174507219337893e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 243,
+     "area_share": 0.0243,
+     "p_measured": 0.0,
+     "p_analytic": 8.652538195189723e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 194,
+     "area_share": 0.0194,
+     "p_measured": 0.020618556701030927,
+     "p_analytic": 0.0004682540077398432,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 60,
+     "area_share": 0.006,
+     "p_measured": 0.3333333333333333,
+     "p_analytic": 0.3048389133265528,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 31,
+     "area_share": 0.0031,
+     "p_measured": 0.7741935483870968,
+     "p_analytic": 0.7532082561097196,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 102,
+     "area_share": 0.0102,
+     "p_measured": 0.9901960784313726,
+     "p_analytic": 0.9984534587974259,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 195,
+     "area_share": 0.0195,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 352,
+     "area_share": 0.0352,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S1_s2_t300": {
+   "shares": {
+    "inside": 0.068,
+    "inside_below_assumed_rho": 0.0031,
+    "outside_above_assumed_eps": 0.006
+   },
+   "kl_area_mean": 0.10539500783092619,
+   "real_miss_rate": 0.01379528459125201,
+   "real_fa_rate": 0.0022405437034082208,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.006799999999999999,
+     "fa": 0.0932
+    },
+    "real_area": {
+     "miss": 0.0009380793522051374,
+     "fa": 0.0020881867315764614
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8823,
+     "area_share": 0.8823,
+     "p_measured": 0.0,
+     "p_analytic": 1.9409481102113426e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 243,
+     "area_share": 0.0243,
+     "p_measured": 0.0,
+     "p_analytic": 8.652538195189723e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 194,
+     "area_share": 0.0194,
+     "p_measured": 0.010309278350515464,
+     "p_analytic": 0.0004682540077398432,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 60,
+     "area_share": 0.006,
+     "p_measured": 0.26666666666666666,
+     "p_analytic": 0.3048389133265533,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 31,
+     "area_share": 0.0031,
+     "p_measured": 0.6129032258064516,
+     "p_analytic": 0.7532082561097188,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 102,
+     "area_share": 0.0102,
+     "p_measured": 1.0,
+     "p_analytic": 0.9984534587974259,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 195,
+     "area_share": 0.0195,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 352,
+     "area_share": 0.0352,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S1_s2_t600": {
+   "shares": {
+    "inside": 0.068,
+    "inside_below_assumed_rho": 0.0031,
+    "outside_above_assumed_eps": 0.006
+   },
+   "kl_area_mean": 0.10539500783092619,
+   "real_miss_rate": 0.01379528459125201,
+   "real_fa_rate": 0.0022405437034082208,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.006799999999999999,
+     "fa": 0.0932
+    },
+    "real_area": {
+     "miss": 0.0009380793522051374,
+     "fa": 0.0020881867315764614
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8823,
+     "area_share": 0.8823,
+     "p_measured": 0.0,
+     "p_analytic": 1.9879521466631836e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 243,
+     "area_share": 0.0243,
+     "p_measured": 0.0,
+     "p_analytic": 8.652538195189723e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 194,
+     "area_share": 0.0194,
+     "p_measured": 0.015463917525773196,
+     "p_analytic": 0.00046825400773984564,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 60,
+     "area_share": 0.006,
+     "p_measured": 0.13333333333333333,
+     "p_analytic": 0.3048389133265533,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 31,
+     "area_share": 0.0031,
+     "p_measured": 0.8387096774193549,
+     "p_analytic": 0.7532082561097196,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 102,
+     "area_share": 0.0102,
+     "p_measured": 1.0,
+     "p_analytic": 0.9984534587974259,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 195,
+     "area_share": 0.0195,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 352,
+     "area_share": 0.0352,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S1_s2_t900": {
+   "shares": {
+    "inside": 0.068,
+    "inside_below_assumed_rho": 0.0031,
+    "outside_above_assumed_eps": 0.006
+   },
+   "kl_area_mean": 0.10539500783092619,
+   "real_miss_rate": 0.01379528459125201,
+   "real_fa_rate": 0.0022405437034082208,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.006799999999999999,
+     "fa": 0.0932
+    },
+    "real_area": {
+     "miss": 0.0009380793522051374,
+     "fa": 0.0020881867315764614
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8823,
+     "area_share": 0.8823,
+     "p_measured": 0.0,
+     "p_analytic": 1.9295408449189466e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 243,
+     "area_share": 0.0243,
+     "p_measured": 0.0,
+     "p_analytic": 8.652538195189723e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 194,
+     "area_share": 0.0194,
+     "p_measured": 0.0,
+     "p_analytic": 0.0004682540077398432,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 60,
+     "area_share": 0.006,
+     "p_measured": 0.36666666666666664,
+     "p_analytic": 0.3048389133265538,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 31,
+     "area_share": 0.0031,
+     "p_measured": 0.7419354838709677,
+     "p_analytic": 0.7532082561097192,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 102,
+     "area_share": 0.0102,
+     "p_measured": 0.9509803921568627,
+     "p_analytic": 0.9984534587974259,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 195,
+     "area_share": 0.0195,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 352,
+     "area_share": 0.0352,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S2_s0_t0": {
+   "shares": {
+    "inside": 0.068,
+    "inside_below_assumed_rho": 0.0031,
+    "outside_above_assumed_eps": 0.006
+   },
+   "kl_area_mean": 0.10539500783092619,
+   "real_miss_rate": 0.01379528459125201,
+   "real_fa_rate": 0.0022405437034082208,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.006799999999999999,
+     "fa": 0.0932
+    },
+    "real_area": {
+     "miss": 0.0009380793522051374,
+     "fa": 0.0020881867315764614
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8823,
+     "area_share": 0.8823,
+     "p_measured": 0.0,
+     "p_analytic": 1.2626262433350483e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 243,
+     "area_share": 0.0243,
+     "p_measured": 0.0,
+     "p_analytic": 8.652538195189723e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 194,
+     "area_share": 0.0194,
+     "p_measured": 0.015463917525773196,
+     "p_analytic": 0.0004682540077398432,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 60,
+     "area_share": 0.006,
+     "p_measured": 0.25,
+     "p_analytic": 0.3048389133265538,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 31,
+     "area_share": 0.0031,
+     "p_measured": 0.5806451612903226,
+     "p_analytic": 0.7532082561097196,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 102,
+     "area_share": 0.0102,
+     "p_measured": 1.0,
+     "p_analytic": 0.9984534587974259,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 195,
+     "area_share": 0.0195,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 352,
+     "area_share": 0.0352,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S2_s0_t300": {
+   "shares": {
+    "inside": 0.0688,
+    "inside_below_assumed_rho": 0.0042,
+    "outside_above_assumed_eps": 0.0052
+   },
+   "kl_area_mean": 0.10525338131411292,
+   "real_miss_rate": 0.018540431559854742,
+   "real_fa_rate": 0.0017790674926611814,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.006879999999999998,
+     "fa": 0.09312000000000001
+    },
+    "real_area": {
+     "miss": 0.0012755816913180066,
+     "fa": 0.0016566676491660923
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8819,
+     "area_share": 0.8819,
+     "p_measured": 0.0,
+     "p_analytic": 1.5747196966807456e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 240,
+     "area_share": 0.024,
+     "p_measured": 0.0,
+     "p_analytic": 5.919678810498353e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 201,
+     "area_share": 0.0201,
+     "p_measured": 0.004975124378109453,
+     "p_analytic": 0.00038456440167284467,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 52,
+     "area_share": 0.0052,
+     "p_measured": 0.28846153846153844,
+     "p_analytic": 0.26574120802429857,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 42,
+     "area_share": 0.0042,
+     "p_measured": 0.7380952380952381,
+     "p_analytic": 0.7413407252505267,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 103,
+     "area_share": 0.0103,
+     "p_measured": 1.0,
+     "p_analytic": 0.9989605012399141,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 191,
+     "area_share": 0.0191,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 352,
+     "area_share": 0.0352,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S2_s0_t600": {
+   "shares": {
+    "inside": 0.068,
+    "inside_below_assumed_rho": 0.0031,
+    "outside_above_assumed_eps": 0.006
+   },
+   "kl_area_mean": 0.10539500783092619,
+   "real_miss_rate": 0.01379528459125201,
+   "real_fa_rate": 0.0022405437034082208,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.006799999999999999,
+     "fa": 0.0932
+    },
+    "real_area": {
+     "miss": 0.0009380793522051374,
+     "fa": 0.0020881867315764614
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8823,
+     "area_share": 0.8823,
+     "p_measured": 0.0,
+     "p_analytic": 2.1660476407373843e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 243,
+     "area_share": 0.0243,
+     "p_measured": 0.0,
+     "p_analytic": 8.652538195189723e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 194,
+     "area_share": 0.0194,
+     "p_measured": 0.015463917525773196,
+     "p_analytic": 0.00046825400773984564,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 60,
+     "area_share": 0.006,
+     "p_measured": 0.3333333333333333,
+     "p_analytic": 0.3048389133265538,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 31,
+     "area_share": 0.0031,
+     "p_measured": 0.7419354838709677,
+     "p_analytic": 0.7532082561097192,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 102,
+     "area_share": 0.0102,
+     "p_measured": 1.0,
+     "p_analytic": 0.9984534587974259,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 195,
+     "area_share": 0.0195,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 352,
+     "area_share": 0.0352,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S2_s0_t900": {
+   "shares": {
+    "inside": 0.0682,
+    "inside_below_assumed_rho": 0.0036,
+    "outside_above_assumed_eps": 0.0046
+   },
+   "kl_area_mean": 0.10530534705326909,
+   "real_miss_rate": 0.016908425866842713,
+   "real_fa_rate": 0.001550529438768461,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.006819999999999998,
+     "fa": 0.09318
+    },
+    "real_area": {
+     "miss": 0.0011531546441186722,
+     "fa": 0.0014447833310444519
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8931,
+     "area_share": 0.8931,
+     "p_measured": 0.0,
+     "p_analytic": 1.4366000601934996e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 178,
+     "area_share": 0.0178,
+     "p_measured": 0.0,
+     "p_analytic": 6.552713861418038e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 163,
+     "area_share": 0.0163,
+     "p_measured": 0.012269938650306749,
+     "p_analytic": 0.00039196139997481463,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 46,
+     "area_share": 0.0046,
+     "p_measured": 0.2826086956521739,
+     "p_analytic": 0.2671885593891713,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 36,
+     "area_share": 0.0036,
+     "p_measured": 0.6388888888888888,
+     "p_analytic": 0.7302597103214674,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 103,
+     "area_share": 0.0103,
+     "p_measured": 0.9902912621359223,
+     "p_analytic": 0.9989605012399141,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 191,
+     "area_share": 0.0191,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 352,
+     "area_share": 0.0352,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S2_s1_t0": {
+   "shares": {
+    "inside": 0.068,
+    "inside_below_assumed_rho": 0.0031,
+    "outside_above_assumed_eps": 0.006
+   },
+   "kl_area_mean": 0.10539500783092619,
+   "real_miss_rate": 0.01379528459125201,
+   "real_fa_rate": 0.0022405437034082208,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.006799999999999999,
+     "fa": 0.0932
+    },
+    "real_area": {
+     "miss": 0.0009380793522051374,
+     "fa": 0.0020881867315764614
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8823,
+     "area_share": 0.8823,
+     "p_measured": 0.0,
+     "p_analytic": 2.3749025753325862e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 243,
+     "area_share": 0.0243,
+     "p_measured": 0.0,
+     "p_analytic": 8.652538195189723e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 194,
+     "area_share": 0.0194,
+     "p_measured": 0.0,
+     "p_analytic": 0.0004682540077398432,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 60,
+     "area_share": 0.006,
+     "p_measured": 0.26666666666666666,
+     "p_analytic": 0.3048389133265533,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 31,
+     "area_share": 0.0031,
+     "p_measured": 0.6774193548387096,
+     "p_analytic": 0.7532082561097196,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 102,
+     "area_share": 0.0102,
+     "p_measured": 0.9411764705882353,
+     "p_analytic": 0.9984534587974259,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 195,
+     "area_share": 0.0195,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 352,
+     "area_share": 0.0352,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S2_s1_t300": {
+   "shares": {
+    "inside": 0.0688,
+    "inside_below_assumed_rho": 0.0042,
+    "outside_above_assumed_eps": 0.0052
+   },
+   "kl_area_mean": 0.10525338131411292,
+   "real_miss_rate": 0.018540431559854742,
+   "real_fa_rate": 0.0017790674926611814,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.006879999999999998,
+     "fa": 0.09312000000000001
+    },
+    "real_area": {
+     "miss": 0.0012755816913180066,
+     "fa": 0.0016566676491660923
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8819,
+     "area_share": 0.8819,
+     "p_measured": 0.0,
+     "p_analytic": 2.1859374493836008e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 240,
+     "area_share": 0.024,
+     "p_measured": 0.0,
+     "p_analytic": 5.919678810498353e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 201,
+     "area_share": 0.0201,
+     "p_measured": 0.004975124378109453,
+     "p_analytic": 0.00038456440167284657,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 52,
+     "area_share": 0.0052,
+     "p_measured": 0.2692307692307692,
+     "p_analytic": 0.26574120802429946,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 42,
+     "area_share": 0.0042,
+     "p_measured": 0.7619047619047619,
+     "p_analytic": 0.7413407252505267,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 103,
+     "area_share": 0.0103,
+     "p_measured": 1.0,
+     "p_analytic": 0.9989605012399141,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 191,
+     "area_share": 0.0191,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 352,
+     "area_share": 0.0352,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S2_s1_t600": {
+   "shares": {
+    "inside": 0.068,
+    "inside_below_assumed_rho": 0.0031,
+    "outside_above_assumed_eps": 0.006
+   },
+   "kl_area_mean": 0.10539500783092619,
+   "real_miss_rate": 0.01379528459125201,
+   "real_fa_rate": 0.0022405437034082208,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.006799999999999999,
+     "fa": 0.0932
+    },
+    "real_area": {
+     "miss": 0.0009380793522051374,
+     "fa": 0.0020881867315764614
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8823,
+     "area_share": 0.8823,
+     "p_measured": 0.0,
+     "p_analytic": 2.214849636967059e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 243,
+     "area_share": 0.0243,
+     "p_measured": 0.0,
+     "p_analytic": 8.652538195189723e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 194,
+     "area_share": 0.0194,
+     "p_measured": 0.005154639175257732,
+     "p_analytic": 0.0004682540077398432,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 60,
+     "area_share": 0.006,
+     "p_measured": 0.2833333333333333,
+     "p_analytic": 0.3048389133265533,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 31,
+     "area_share": 0.0031,
+     "p_measured": 0.7419354838709677,
+     "p_analytic": 0.7532082561097196,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 102,
+     "area_share": 0.0102,
+     "p_measured": 1.0,
+     "p_analytic": 0.9984534587974259,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 195,
+     "area_share": 0.0195,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 352,
+     "area_share": 0.0352,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S2_s1_t900": {
+   "shares": {
+    "inside": 0.0682,
+    "inside_below_assumed_rho": 0.0036,
+    "outside_above_assumed_eps": 0.0046
+   },
+   "kl_area_mean": 0.10530534705326909,
+   "real_miss_rate": 0.016908425866842713,
+   "real_fa_rate": 0.001550529438768461,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.006819999999999998,
+     "fa": 0.09318
+    },
+    "real_area": {
+     "miss": 0.0011531546441186722,
+     "fa": 0.0014447833310444519
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8931,
+     "area_share": 0.8931,
+     "p_measured": 0.0,
+     "p_analytic": 1.5302471526824885e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 178,
+     "area_share": 0.0178,
+     "p_measured": 0.0,
+     "p_analytic": 6.552713861418038e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 163,
+     "area_share": 0.0163,
+     "p_measured": 0.012269938650306749,
+     "p_analytic": 0.00039196139997481463,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 46,
+     "area_share": 0.0046,
+     "p_measured": 0.30434782608695654,
+     "p_analytic": 0.2671885593891704,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 36,
+     "area_share": 0.0036,
+     "p_measured": 0.7222222222222222,
+     "p_analytic": 0.7302597103214674,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 103,
+     "area_share": 0.0103,
+     "p_measured": 0.9805825242718447,
+     "p_analytic": 0.9989605012399141,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 191,
+     "area_share": 0.0191,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 352,
+     "area_share": 0.0352,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S2_s2_t0": {
+   "shares": {
+    "inside": 0.068,
+    "inside_below_assumed_rho": 0.0031,
+    "outside_above_assumed_eps": 0.006
+   },
+   "kl_area_mean": 0.10539500783092619,
+   "real_miss_rate": 0.01379528459125201,
+   "real_fa_rate": 0.0022405437034082208,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.006799999999999999,
+     "fa": 0.0932
+    },
+    "real_area": {
+     "miss": 0.0009380793522051374,
+     "fa": 0.0020881867315764614
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8823,
+     "area_share": 0.8823,
+     "p_measured": 0.0,
+     "p_analytic": 1.4093100554722417e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 243,
+     "area_share": 0.0243,
+     "p_measured": 0.0,
+     "p_analytic": 8.652538195189723e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 194,
+     "area_share": 0.0194,
+     "p_measured": 0.02577319587628866,
+     "p_analytic": 0.0004682540077398432,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 60,
+     "area_share": 0.006,
+     "p_measured": 0.26666666666666666,
+     "p_analytic": 0.3048389133265533,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 31,
+     "area_share": 0.0031,
+     "p_measured": 0.7741935483870968,
+     "p_analytic": 0.7532082561097192,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 102,
+     "area_share": 0.0102,
+     "p_measured": 1.0,
+     "p_analytic": 0.9984534587974259,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 195,
+     "area_share": 0.0195,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 352,
+     "area_share": 0.0352,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S2_s2_t300": {
+   "shares": {
+    "inside": 0.0688,
+    "inside_below_assumed_rho": 0.0042,
+    "outside_above_assumed_eps": 0.0052
+   },
+   "kl_area_mean": 0.10525338131411292,
+   "real_miss_rate": 0.018540431559854742,
+   "real_fa_rate": 0.0017790674926611814,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.006879999999999998,
+     "fa": 0.09312000000000001
+    },
+    "real_area": {
+     "miss": 0.0012755816913180066,
+     "fa": 0.0016566676491660923
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8819,
+     "area_share": 0.8819,
+     "p_measured": 0.0,
+     "p_analytic": 2.54654628429253e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 240,
+     "area_share": 0.024,
+     "p_measured": 0.0,
+     "p_analytic": 5.919678810498353e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 201,
+     "area_share": 0.0201,
+     "p_measured": 0.014925373134328358,
+     "p_analytic": 0.00038456440167284467,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 52,
+     "area_share": 0.0052,
+     "p_measured": 0.21153846153846154,
+     "p_analytic": 0.26574120802429946,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 42,
+     "area_share": 0.0042,
+     "p_measured": 0.8095238095238095,
+     "p_analytic": 0.7413407252505257,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 103,
+     "area_share": 0.0103,
+     "p_measured": 0.9902912621359223,
+     "p_analytic": 0.9989605012399141,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 191,
+     "area_share": 0.0191,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 352,
+     "area_share": 0.0352,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S2_s2_t600": {
+   "shares": {
+    "inside": 0.068,
+    "inside_below_assumed_rho": 0.0031,
+    "outside_above_assumed_eps": 0.006
+   },
+   "kl_area_mean": 0.10539500783092619,
+   "real_miss_rate": 0.01379528459125201,
+   "real_fa_rate": 0.0022405437034082208,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.006799999999999999,
+     "fa": 0.0932
+    },
+    "real_area": {
+     "miss": 0.0009380793522051374,
+     "fa": 0.0020881867315764614
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8823,
+     "area_share": 0.8823,
+     "p_measured": 0.0,
+     "p_analytic": 1.5967728939682708e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 243,
+     "area_share": 0.0243,
+     "p_measured": 0.0,
+     "p_analytic": 8.652538195189723e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 194,
+     "area_share": 0.0194,
+     "p_measured": 0.0,
+     "p_analytic": 0.0004682540077398432,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 60,
+     "area_share": 0.006,
+     "p_measured": 0.31666666666666665,
+     "p_analytic": 0.3048389133265533,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 31,
+     "area_share": 0.0031,
+     "p_measured": 0.7419354838709677,
+     "p_analytic": 0.7532082561097192,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 102,
+     "area_share": 0.0102,
+     "p_measured": 0.9901960784313726,
+     "p_analytic": 0.9984534587974259,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 195,
+     "area_share": 0.0195,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 352,
+     "area_share": 0.0352,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S2_s2_t900": {
+   "shares": {
+    "inside": 0.0682,
+    "inside_below_assumed_rho": 0.0036,
+    "outside_above_assumed_eps": 0.0046
+   },
+   "kl_area_mean": 0.10530534705326909,
+   "real_miss_rate": 0.016908425866842713,
+   "real_fa_rate": 0.001550529438768461,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.006819999999999998,
+     "fa": 0.09318
+    },
+    "real_area": {
+     "miss": 0.0011531546441186722,
+     "fa": 0.0014447833310444519
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8931,
+     "area_share": 0.8931,
+     "p_measured": 0.0,
+     "p_analytic": 1.7812734092356367e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 178,
+     "area_share": 0.0178,
+     "p_measured": 0.0,
+     "p_analytic": 6.552713861418038e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 163,
+     "area_share": 0.0163,
+     "p_measured": 0.006134969325153374,
+     "p_analytic": 0.00039196139997481463,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 46,
+     "area_share": 0.0046,
+     "p_measured": 0.30434782608695654,
+     "p_analytic": 0.2671885593891704,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 36,
+     "area_share": 0.0036,
+     "p_measured": 0.75,
+     "p_analytic": 0.7302597103214674,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 103,
+     "area_share": 0.0103,
+     "p_measured": 0.9902912621359223,
+     "p_analytic": 0.9989605012399141,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 191,
+     "area_share": 0.0191,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 352,
+     "area_share": 0.0352,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S3_s0_t0": {
+   "shares": {
+    "inside": 0.068,
+    "inside_below_assumed_rho": 0.0031,
+    "outside_above_assumed_eps": 0.006
+   },
+   "kl_area_mean": 0.10539500783092619,
+   "real_miss_rate": 0.01379528459125201,
+   "real_fa_rate": 0.0022405437034082208,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.006799999999999999,
+     "fa": 0.0932
+    },
+    "real_area": {
+     "miss": 0.0009380793522051374,
+     "fa": 0.0020881867315764614
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8823,
+     "area_share": 0.8823,
+     "p_measured": 0.0,
+     "p_analytic": 1.9827790705656687e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 243,
+     "area_share": 0.0243,
+     "p_measured": 0.0,
+     "p_analytic": 8.652538195189723e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 194,
+     "area_share": 0.0194,
+     "p_measured": 0.005154639175257732,
+     "p_analytic": 0.0004682540077398432,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 60,
+     "area_share": 0.006,
+     "p_measured": 0.31666666666666665,
+     "p_analytic": 0.3048389133265538,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 31,
+     "area_share": 0.0031,
+     "p_measured": 0.7096774193548387,
+     "p_analytic": 0.7532082561097192,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 102,
+     "area_share": 0.0102,
+     "p_measured": 0.9901960784313726,
+     "p_analytic": 0.9984534587974259,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 195,
+     "area_share": 0.0195,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 352,
+     "area_share": 0.0352,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S3_s0_t300": {
+   "shares": {
+    "inside": 0.07,
+    "inside_below_assumed_rho": 0.0043,
+    "outside_above_assumed_eps": 0.0049
+   },
+   "kl_area_mean": 0.10561196775688006,
+   "real_miss_rate": 0.02060459522542113,
+   "real_fa_rate": 0.0018858498673092951,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.006999999999999999,
+     "fa": 0.093
+    },
+    "real_area": {
+     "miss": 0.001442321665779485,
+     "fa": 0.0017538403765976443
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8803,
+     "area_share": 0.8803,
+     "p_measured": 0.0,
+     "p_analytic": 2.1335329764267682e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 248,
+     "area_share": 0.0248,
+     "p_measured": 0.0,
+     "p_analytic": 8.618269595437962e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 200,
+     "area_share": 0.02,
+     "p_measured": 0.015,
+     "p_analytic": 0.0005283524652768534,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 49,
+     "area_share": 0.0049,
+     "p_measured": 0.32653061224489793,
+     "p_analytic": 0.3012589786683024,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 43,
+     "area_share": 0.0043,
+     "p_measured": 0.5813953488372093,
+     "p_analytic": 0.7080055207055131,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 104,
+     "area_share": 0.0104,
+     "p_measured": 0.9807692307692307,
+     "p_analytic": 0.9988846910457725,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 193,
+     "area_share": 0.0193,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 360,
+     "area_share": 0.036,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S3_s0_t600": {
+   "shares": {
+    "inside": 0.071,
+    "inside_below_assumed_rho": 0.0049,
+    "outside_above_assumed_eps": 0.0049
+   },
+   "kl_area_mean": 0.10560355400942262,
+   "real_miss_rate": 0.02405815593098426,
+   "real_fa_rate": 0.001620836014484809,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.007099999999999998,
+     "fa": 0.09290000000000001
+    },
+    "real_area": {
+     "miss": 0.0017081290710998821,
+     "fa": 0.0015057566574563877
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8795,
+     "area_share": 0.8795,
+     "p_measured": 0.0,
+     "p_analytic": 2.4136211322678312e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 249,
+     "area_share": 0.0249,
+     "p_measured": 0.0,
+     "p_analytic": 8.51295342448065e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 197,
+     "area_share": 0.0197,
+     "p_measured": 0.0,
+     "p_analytic": 0.0004316990315245051,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 49,
+     "area_share": 0.0049,
+     "p_measured": 0.24489795918367346,
+     "p_analytic": 0.25754757199610123,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 49,
+     "area_share": 0.0049,
+     "p_measured": 0.7346938775510204,
+     "p_analytic": 0.689698093463412,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 105,
+     "area_share": 0.0105,
+     "p_measured": 0.9904761904761905,
+     "p_analytic": 0.998962027594736,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 195,
+     "area_share": 0.0195,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 361,
+     "area_share": 0.0361,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S3_s0_t900": {
+   "shares": {
+    "inside": 0.0713,
+    "inside_below_assumed_rho": 0.005,
+    "outside_above_assumed_eps": 0.0047
+   },
+   "kl_area_mean": 0.1055466441416789,
+   "real_miss_rate": 0.02334908170760308,
+   "real_fa_rate": 0.0016543839317056143,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.007129999999999998,
+     "fa": 0.09287000000000001
+    },
+    "real_area": {
+     "miss": 0.00166478952575209,
+     "fa": 0.001536426357375004
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8784,
+     "area_share": 0.8784,
+     "p_measured": 0.0,
+     "p_analytic": 1.529835069997171e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 252,
+     "area_share": 0.0252,
+     "p_measured": 0.0,
+     "p_analytic": 6.665390714333663e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 204,
+     "area_share": 0.0204,
+     "p_measured": 0.014705882352941176,
+     "p_analytic": 0.000437559704791341,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 47,
+     "area_share": 0.0047,
+     "p_measured": 0.3829787234042553,
+     "p_analytic": 0.2722350953939007,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 50,
+     "area_share": 0.005,
+     "p_measured": 0.72,
+     "p_analytic": 0.7032744657926848,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 104,
+     "area_share": 0.0104,
+     "p_measured": 0.9903846153846154,
+     "p_analytic": 0.9990314871847445,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 195,
+     "area_share": 0.0195,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 364,
+     "area_share": 0.0364,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S3_s1_t0": {
+   "shares": {
+    "inside": 0.068,
+    "inside_below_assumed_rho": 0.0031,
+    "outside_above_assumed_eps": 0.006
+   },
+   "kl_area_mean": 0.10539500783092619,
+   "real_miss_rate": 0.01379528459125201,
+   "real_fa_rate": 0.0022405437034082208,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.006799999999999999,
+     "fa": 0.0932
+    },
+    "real_area": {
+     "miss": 0.0009380793522051374,
+     "fa": 0.0020881867315764614
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8823,
+     "area_share": 0.8823,
+     "p_measured": 0.0,
+     "p_analytic": 2.1281735044966925e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 243,
+     "area_share": 0.0243,
+     "p_measured": 0.0,
+     "p_analytic": 8.652538195189723e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 194,
+     "area_share": 0.0194,
+     "p_measured": 0.0,
+     "p_analytic": 0.0004682540077398432,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 60,
+     "area_share": 0.006,
+     "p_measured": 0.3333333333333333,
+     "p_analytic": 0.3048389133265538,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 31,
+     "area_share": 0.0031,
+     "p_measured": 0.7096774193548387,
+     "p_analytic": 0.7532082561097196,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 102,
+     "area_share": 0.0102,
+     "p_measured": 0.9901960784313726,
+     "p_analytic": 0.9984534587974259,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 195,
+     "area_share": 0.0195,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 352,
+     "area_share": 0.0352,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S3_s1_t300": {
+   "shares": {
+    "inside": 0.07,
+    "inside_below_assumed_rho": 0.0043,
+    "outside_above_assumed_eps": 0.0049
+   },
+   "kl_area_mean": 0.10561196775688006,
+   "real_miss_rate": 0.02060459522542113,
+   "real_fa_rate": 0.0018858498673092951,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.006999999999999999,
+     "fa": 0.093
+    },
+    "real_area": {
+     "miss": 0.001442321665779485,
+     "fa": 0.0017538403765976443
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8803,
+     "area_share": 0.8803,
+     "p_measured": 0.0,
+     "p_analytic": 1.775062183915578e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 248,
+     "area_share": 0.0248,
+     "p_measured": 0.0,
+     "p_analytic": 8.618269595437962e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 200,
+     "area_share": 0.02,
+     "p_measured": 0.005,
+     "p_analytic": 0.0005283524652768534,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 49,
+     "area_share": 0.0049,
+     "p_measured": 0.24489795918367346,
+     "p_analytic": 0.301258978668302,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 43,
+     "area_share": 0.0043,
+     "p_measured": 0.813953488372093,
+     "p_analytic": 0.7080055207055146,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 104,
+     "area_share": 0.0104,
+     "p_measured": 0.9807692307692307,
+     "p_analytic": 0.9988846910457725,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 193,
+     "area_share": 0.0193,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 360,
+     "area_share": 0.036,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S3_s1_t600": {
+   "shares": {
+    "inside": 0.071,
+    "inside_below_assumed_rho": 0.0049,
+    "outside_above_assumed_eps": 0.0049
+   },
+   "kl_area_mean": 0.10560355400942262,
+   "real_miss_rate": 0.02405815593098426,
+   "real_fa_rate": 0.001620836014484809,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.007099999999999998,
+     "fa": 0.09290000000000001
+    },
+    "real_area": {
+     "miss": 0.0017081290710998821,
+     "fa": 0.0015057566574563877
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8795,
+     "area_share": 0.8795,
+     "p_measured": 0.0,
+     "p_analytic": 2.045901054620923e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 249,
+     "area_share": 0.0249,
+     "p_measured": 0.0,
+     "p_analytic": 8.51295342448065e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 197,
+     "area_share": 0.0197,
+     "p_measured": 0.0,
+     "p_analytic": 0.0004316990315245051,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 49,
+     "area_share": 0.0049,
+     "p_measured": 0.16326530612244897,
+     "p_analytic": 0.25754757199610123,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 49,
+     "area_share": 0.0049,
+     "p_measured": 0.6326530612244898,
+     "p_analytic": 0.689698093463413,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 105,
+     "area_share": 0.0105,
+     "p_measured": 1.0,
+     "p_analytic": 0.998962027594736,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 195,
+     "area_share": 0.0195,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 361,
+     "area_share": 0.0361,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S3_s1_t900": {
+   "shares": {
+    "inside": 0.0713,
+    "inside_below_assumed_rho": 0.005,
+    "outside_above_assumed_eps": 0.0047
+   },
+   "kl_area_mean": 0.1055466441416789,
+   "real_miss_rate": 0.02334908170760308,
+   "real_fa_rate": 0.0016543839317056143,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.007129999999999998,
+     "fa": 0.09287000000000001
+    },
+    "real_area": {
+     "miss": 0.00166478952575209,
+     "fa": 0.001536426357375004
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8784,
+     "area_share": 0.8784,
+     "p_measured": 0.0,
+     "p_analytic": 1.819824467503456e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 252,
+     "area_share": 0.0252,
+     "p_measured": 0.0,
+     "p_analytic": 6.665390714333663e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 204,
+     "area_share": 0.0204,
+     "p_measured": 0.0196078431372549,
+     "p_analytic": 0.000437559704791341,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 47,
+     "area_share": 0.0047,
+     "p_measured": 0.19148936170212766,
+     "p_analytic": 0.27223509539390023,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 50,
+     "area_share": 0.005,
+     "p_measured": 0.74,
+     "p_analytic": 0.7032744657926848,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 104,
+     "area_share": 0.0104,
+     "p_measured": 1.0,
+     "p_analytic": 0.9990314871847445,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 195,
+     "area_share": 0.0195,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 364,
+     "area_share": 0.0364,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S3_s2_t0": {
+   "shares": {
+    "inside": 0.068,
+    "inside_below_assumed_rho": 0.0031,
+    "outside_above_assumed_eps": 0.006
+   },
+   "kl_area_mean": 0.10539500783092619,
+   "real_miss_rate": 0.01379528459125201,
+   "real_fa_rate": 0.0022405437034082208,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.006799999999999999,
+     "fa": 0.0932
+    },
+    "real_area": {
+     "miss": 0.0009380793522051374,
+     "fa": 0.0020881867315764614
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8823,
+     "area_share": 0.8823,
+     "p_measured": 0.0,
+     "p_analytic": 1.7142309109447926e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 243,
+     "area_share": 0.0243,
+     "p_measured": 0.0,
+     "p_analytic": 8.652538195189723e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 194,
+     "area_share": 0.0194,
+     "p_measured": 0.0,
+     "p_analytic": 0.0004682540077398432,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 60,
+     "area_share": 0.006,
+     "p_measured": 0.3333333333333333,
+     "p_analytic": 0.3048389133265538,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 31,
+     "area_share": 0.0031,
+     "p_measured": 0.7741935483870968,
+     "p_analytic": 0.7532082561097196,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 102,
+     "area_share": 0.0102,
+     "p_measured": 1.0,
+     "p_analytic": 0.9984534587974259,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 195,
+     "area_share": 0.0195,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 352,
+     "area_share": 0.0352,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S3_s2_t300": {
+   "shares": {
+    "inside": 0.07,
+    "inside_below_assumed_rho": 0.0043,
+    "outside_above_assumed_eps": 0.0049
+   },
+   "kl_area_mean": 0.10561196775688006,
+   "real_miss_rate": 0.02060459522542113,
+   "real_fa_rate": 0.0018858498673092951,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.006999999999999999,
+     "fa": 0.093
+    },
+    "real_area": {
+     "miss": 0.001442321665779485,
+     "fa": 0.0017538403765976443
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8803,
+     "area_share": 0.8803,
+     "p_measured": 0.0,
+     "p_analytic": 1.7019930189239018e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 248,
+     "area_share": 0.0248,
+     "p_measured": 0.0,
+     "p_analytic": 8.618269595437962e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 200,
+     "area_share": 0.02,
+     "p_measured": 0.01,
+     "p_analytic": 0.0005283524652768534,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 49,
+     "area_share": 0.0049,
+     "p_measured": 0.2857142857142857,
+     "p_analytic": 0.3012589786683024,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 43,
+     "area_share": 0.0043,
+     "p_measured": 0.7441860465116279,
+     "p_analytic": 0.7080055207055146,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 104,
+     "area_share": 0.0104,
+     "p_measured": 0.9903846153846154,
+     "p_analytic": 0.9988846910457725,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 193,
+     "area_share": 0.0193,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 360,
+     "area_share": 0.036,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S3_s2_t600": {
+   "shares": {
+    "inside": 0.071,
+    "inside_below_assumed_rho": 0.0049,
+    "outside_above_assumed_eps": 0.0049
+   },
+   "kl_area_mean": 0.10560355400942262,
+   "real_miss_rate": 0.02405815593098426,
+   "real_fa_rate": 0.001620836014484809,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.007099999999999998,
+     "fa": 0.09290000000000001
+    },
+    "real_area": {
+     "miss": 0.0017081290710998821,
+     "fa": 0.0015057566574563877
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8795,
+     "area_share": 0.8795,
+     "p_measured": 0.0,
+     "p_analytic": 2.013165754235812e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 249,
+     "area_share": 0.0249,
+     "p_measured": 0.0,
+     "p_analytic": 8.51295342448065e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 197,
+     "area_share": 0.0197,
+     "p_measured": 0.01015228426395939,
+     "p_analytic": 0.0004316990315245051,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 49,
+     "area_share": 0.0049,
+     "p_measured": 0.32653061224489793,
+     "p_analytic": 0.25754757199610123,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 49,
+     "area_share": 0.0049,
+     "p_measured": 0.6530612244897959,
+     "p_analytic": 0.689698093463413,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 105,
+     "area_share": 0.0105,
+     "p_measured": 0.9619047619047619,
+     "p_analytic": 0.998962027594736,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 195,
+     "area_share": 0.0195,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 361,
+     "area_share": 0.0361,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S3_s2_t900": {
+   "shares": {
+    "inside": 0.0713,
+    "inside_below_assumed_rho": 0.005,
+    "outside_above_assumed_eps": 0.0047
+   },
+   "kl_area_mean": 0.1055466441416789,
+   "real_miss_rate": 0.02334908170760308,
+   "real_fa_rate": 0.0016543839317056143,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.007129999999999998,
+     "fa": 0.09287000000000001
+    },
+    "real_area": {
+     "miss": 0.00166478952575209,
+     "fa": 0.001536426357375004
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8784,
+     "area_share": 0.8784,
+     "p_measured": 0.0,
+     "p_analytic": 2.451146893171448e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 252,
+     "area_share": 0.0252,
+     "p_measured": 0.0,
+     "p_analytic": 6.665390714333663e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 204,
+     "area_share": 0.0204,
+     "p_measured": 0.0,
+     "p_analytic": 0.0004375597047913389,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 47,
+     "area_share": 0.0047,
+     "p_measured": 0.2553191489361702,
+     "p_analytic": 0.27223509539390023,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 50,
+     "area_share": 0.005,
+     "p_measured": 0.66,
+     "p_analytic": 0.7032744657926844,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 104,
+     "area_share": 0.0104,
+     "p_measured": 1.0,
+     "p_analytic": 0.9990314871847445,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 195,
+     "area_share": 0.0195,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 364,
+     "area_share": 0.0364,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S4_s0_t0": {
+   "shares": {
+    "inside": 0.068,
+    "inside_below_assumed_rho": 0.0031,
+    "outside_above_assumed_eps": 0.006
+   },
+   "kl_area_mean": 0.10539500783092619,
+   "real_miss_rate": 0.01379528459125201,
+   "real_fa_rate": 0.0022405437034082208,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.006799999999999999,
+     "fa": 0.0932
+    },
+    "real_area": {
+     "miss": 0.0009380793522051374,
+     "fa": 0.0020881867315764614
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8823,
+     "area_share": 0.8823,
+     "p_measured": 0.0,
+     "p_analytic": 2.1189723786870115e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 243,
+     "area_share": 0.0243,
+     "p_measured": 0.0,
+     "p_analytic": 8.652538195189723e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 194,
+     "area_share": 0.0194,
+     "p_measured": 0.010309278350515464,
+     "p_analytic": 0.0004682540077398432,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 60,
+     "area_share": 0.006,
+     "p_measured": 0.23333333333333334,
+     "p_analytic": 0.3048389133265533,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 31,
+     "area_share": 0.0031,
+     "p_measured": 0.8387096774193549,
+     "p_analytic": 0.7532082561097205,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 102,
+     "area_share": 0.0102,
+     "p_measured": 1.0,
+     "p_analytic": 0.9984534587974259,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 195,
+     "area_share": 0.0195,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 352,
+     "area_share": 0.0352,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S4_s0_t300": {
+   "shares": {
+    "inside": 0.0703,
+    "inside_below_assumed_rho": 0.0045,
+    "outside_above_assumed_eps": 0.0051
+   },
+   "kl_area_mean": 0.1051393018008529,
+   "real_miss_rate": 0.02071531275828231,
+   "real_fa_rate": 0.0015867805150407963,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.007029999999999999,
+     "fa": 0.09297
+    },
+    "real_area": {
+     "miss": 0.0014562864869072433,
+     "fa": 0.0014752298448334283
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8807,
+     "area_share": 0.8807,
+     "p_measured": 0.0,
+     "p_analytic": 1.841072690514865e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 240,
+     "area_share": 0.024,
+     "p_measured": 0.0,
+     "p_analytic": 8.334935342234155e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 199,
+     "area_share": 0.0199,
+     "p_measured": 0.005025125628140704,
+     "p_analytic": 0.00040560091644094645,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 51,
+     "area_share": 0.0051,
+     "p_measured": 0.27450980392156865,
+     "p_analytic": 0.23952843740008806,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 44,
+     "area_share": 0.0044,
+     "p_measured": 0.7045454545454546,
+     "p_analytic": 0.7205977117813553,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 106,
+     "area_share": 0.0106,
+     "p_measured": 0.9811320754716981,
+     "p_analytic": 0.99871272579661,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 195,
+     "area_share": 0.0195,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 358,
+     "area_share": 0.0358,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S4_s0_t600": {
+   "shares": {
+    "inside": 0.071,
+    "inside_below_assumed_rho": 0.0049,
+    "outside_above_assumed_eps": 0.0049
+   },
+   "kl_area_mean": 0.10560355400942262,
+   "real_miss_rate": 0.02405815593098426,
+   "real_fa_rate": 0.001620836014484809,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.007099999999999998,
+     "fa": 0.09290000000000001
+    },
+    "real_area": {
+     "miss": 0.0017081290710998821,
+     "fa": 0.0015057566574563877
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8795,
+     "area_share": 0.8795,
+     "p_measured": 0.0,
+     "p_analytic": 1.880429034732731e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 249,
+     "area_share": 0.0249,
+     "p_measured": 0.0,
+     "p_analytic": 8.51295342448065e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 197,
+     "area_share": 0.0197,
+     "p_measured": 0.0,
+     "p_analytic": 0.0004316990315245051,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 49,
+     "area_share": 0.0049,
+     "p_measured": 0.24489795918367346,
+     "p_analytic": 0.2575475719961008,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 49,
+     "area_share": 0.0049,
+     "p_measured": 0.6122448979591837,
+     "p_analytic": 0.689698093463413,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 105,
+     "area_share": 0.0105,
+     "p_measured": 0.9904761904761905,
+     "p_analytic": 0.998962027594736,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 195,
+     "area_share": 0.0195,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 361,
+     "area_share": 0.0361,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S4_s0_t900": {
+   "shares": {
+    "inside": 0.0701,
+    "inside_below_assumed_rho": 0.004,
+    "outside_above_assumed_eps": 0.0044
+   },
+   "kl_area_mean": 0.10524309442641107,
+   "real_miss_rate": 0.018006839794598717,
+   "real_fa_rate": 0.00144813948376775,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.007009999999999998,
+     "fa": 0.09299
+    },
+    "real_area": {
+     "miss": 0.0012622794696013663,
+     "fa": 0.0013466249059556307
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8908,
+     "area_share": 0.8908,
+     "p_measured": 0.0,
+     "p_analytic": 1.5378650968979494e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 184,
+     "area_share": 0.0184,
+     "p_measured": 0.0,
+     "p_analytic": 7.65170126802531e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 163,
+     "area_share": 0.0163,
+     "p_measured": 0.018404907975460124,
+     "p_analytic": 0.0004520247280470701,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 44,
+     "area_share": 0.0044,
+     "p_measured": 0.3409090909090909,
+     "p_analytic": 0.25758715051902736,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 40,
+     "area_share": 0.004,
+     "p_measured": 0.6,
+     "p_analytic": 0.7291439043093254,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 102,
+     "area_share": 0.0102,
+     "p_measured": 0.9803921568627451,
+     "p_analytic": 0.9990824495018139,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 194,
+     "area_share": 0.0194,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 365,
+     "area_share": 0.0365,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S4_s1_t0": {
+   "shares": {
+    "inside": 0.068,
+    "inside_below_assumed_rho": 0.0031,
+    "outside_above_assumed_eps": 0.006
+   },
+   "kl_area_mean": 0.10539500783092619,
+   "real_miss_rate": 0.01379528459125201,
+   "real_fa_rate": 0.0022405437034082208,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.006799999999999999,
+     "fa": 0.0932
+    },
+    "real_area": {
+     "miss": 0.0009380793522051374,
+     "fa": 0.0020881867315764614
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8823,
+     "area_share": 0.8823,
+     "p_measured": 0.0,
+     "p_analytic": 2.584975089939507e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 243,
+     "area_share": 0.0243,
+     "p_measured": 0.0,
+     "p_analytic": 8.652538195189723e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 194,
+     "area_share": 0.0194,
+     "p_measured": 0.005154639175257732,
+     "p_analytic": 0.00046825400773984564,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 60,
+     "area_share": 0.006,
+     "p_measured": 0.3,
+     "p_analytic": 0.3048389133265533,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 31,
+     "area_share": 0.0031,
+     "p_measured": 0.6774193548387096,
+     "p_analytic": 0.7532082561097196,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 102,
+     "area_share": 0.0102,
+     "p_measured": 0.9705882352941176,
+     "p_analytic": 0.9984534587974259,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 195,
+     "area_share": 0.0195,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 352,
+     "area_share": 0.0352,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S4_s1_t300": {
+   "shares": {
+    "inside": 0.0703,
+    "inside_below_assumed_rho": 0.0045,
+    "outside_above_assumed_eps": 0.0051
+   },
+   "kl_area_mean": 0.1051393018008529,
+   "real_miss_rate": 0.02071531275828231,
+   "real_fa_rate": 0.0015867805150407963,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.007029999999999999,
+     "fa": 0.09297
+    },
+    "real_area": {
+     "miss": 0.0014562864869072433,
+     "fa": 0.0014752298448334283
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8807,
+     "area_share": 0.8807,
+     "p_measured": 0.0,
+     "p_analytic": 2.011132812299543e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 240,
+     "area_share": 0.024,
+     "p_measured": 0.0,
+     "p_analytic": 8.334935342234155e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 199,
+     "area_share": 0.0199,
+     "p_measured": 0.010050251256281407,
+     "p_analytic": 0.00040560091644094645,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 51,
+     "area_share": 0.0051,
+     "p_measured": 0.35294117647058826,
+     "p_analytic": 0.2395284374000876,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 44,
+     "area_share": 0.0044,
+     "p_measured": 0.6363636363636364,
+     "p_analytic": 0.7205977117813553,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 106,
+     "area_share": 0.0106,
+     "p_measured": 1.0,
+     "p_analytic": 0.99871272579661,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 195,
+     "area_share": 0.0195,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 358,
+     "area_share": 0.0358,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S4_s1_t600": {
+   "shares": {
+    "inside": 0.071,
+    "inside_below_assumed_rho": 0.0049,
+    "outside_above_assumed_eps": 0.0049
+   },
+   "kl_area_mean": 0.10560355400942262,
+   "real_miss_rate": 0.02405815593098426,
+   "real_fa_rate": 0.001620836014484809,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.007099999999999998,
+     "fa": 0.09290000000000001
+    },
+    "real_area": {
+     "miss": 0.0017081290710998821,
+     "fa": 0.0015057566574563877
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8795,
+     "area_share": 0.8795,
+     "p_measured": 0.0,
+     "p_analytic": 2.0463296396214708e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 249,
+     "area_share": 0.0249,
+     "p_measured": 0.0,
+     "p_analytic": 8.51295342448065e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 197,
+     "area_share": 0.0197,
+     "p_measured": 0.005076142131979695,
+     "p_analytic": 0.0004316990315245051,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 49,
+     "area_share": 0.0049,
+     "p_measured": 0.24489795918367346,
+     "p_analytic": 0.25754757199610123,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 49,
+     "area_share": 0.0049,
+     "p_measured": 0.7959183673469388,
+     "p_analytic": 0.689698093463413,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 105,
+     "area_share": 0.0105,
+     "p_measured": 0.9904761904761905,
+     "p_analytic": 0.998962027594736,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 195,
+     "area_share": 0.0195,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 361,
+     "area_share": 0.0361,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S4_s1_t900": {
+   "shares": {
+    "inside": 0.0701,
+    "inside_below_assumed_rho": 0.004,
+    "outside_above_assumed_eps": 0.0044
+   },
+   "kl_area_mean": 0.10524309442641107,
+   "real_miss_rate": 0.018006839794598717,
+   "real_fa_rate": 0.00144813948376775,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.007009999999999998,
+     "fa": 0.09299
+    },
+    "real_area": {
+     "miss": 0.0012622794696013663,
+     "fa": 0.0013466249059556307
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8908,
+     "area_share": 0.8908,
+     "p_measured": 0.0,
+     "p_analytic": 1.8189972414125755e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 184,
+     "area_share": 0.0184,
+     "p_measured": 0.0,
+     "p_analytic": 7.65170126802531e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 163,
+     "area_share": 0.0163,
+     "p_measured": 0.012269938650306749,
+     "p_analytic": 0.0004520247280470701,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 44,
+     "area_share": 0.0044,
+     "p_measured": 0.38636363636363635,
+     "p_analytic": 0.25758715051902736,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 40,
+     "area_share": 0.004,
+     "p_measured": 0.725,
+     "p_analytic": 0.7291439043093254,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 102,
+     "area_share": 0.0102,
+     "p_measured": 0.9901960784313726,
+     "p_analytic": 0.9990824495018139,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 194,
+     "area_share": 0.0194,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 365,
+     "area_share": 0.0365,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S4_s2_t0": {
+   "shares": {
+    "inside": 0.068,
+    "inside_below_assumed_rho": 0.0031,
+    "outside_above_assumed_eps": 0.006
+   },
+   "kl_area_mean": 0.10539500783092619,
+   "real_miss_rate": 0.01379528459125201,
+   "real_fa_rate": 0.0022405437034082208,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.006799999999999999,
+     "fa": 0.0932
+    },
+    "real_area": {
+     "miss": 0.0009380793522051374,
+     "fa": 0.0020881867315764614
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8823,
+     "area_share": 0.8823,
+     "p_measured": 0.0,
+     "p_analytic": 2.3273763831163622e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 243,
+     "area_share": 0.0243,
+     "p_measured": 0.0,
+     "p_analytic": 8.652538195189723e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 194,
+     "area_share": 0.0194,
+     "p_measured": 0.015463917525773196,
+     "p_analytic": 0.0004682540077398432,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 60,
+     "area_share": 0.006,
+     "p_measured": 0.2833333333333333,
+     "p_analytic": 0.3048389133265533,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 31,
+     "area_share": 0.0031,
+     "p_measured": 0.8064516129032258,
+     "p_analytic": 0.7532082561097196,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 102,
+     "area_share": 0.0102,
+     "p_measured": 1.0,
+     "p_analytic": 0.9984534587974259,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 195,
+     "area_share": 0.0195,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 352,
+     "area_share": 0.0352,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S4_s2_t300": {
+   "shares": {
+    "inside": 0.0703,
+    "inside_below_assumed_rho": 0.0045,
+    "outside_above_assumed_eps": 0.0051
+   },
+   "kl_area_mean": 0.1051393018008529,
+   "real_miss_rate": 0.02071531275828231,
+   "real_fa_rate": 0.0015867805150407963,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.007029999999999999,
+     "fa": 0.09297
+    },
+    "real_area": {
+     "miss": 0.0014562864869072433,
+     "fa": 0.0014752298448334283
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8807,
+     "area_share": 0.8807,
+     "p_measured": 0.0,
+     "p_analytic": 1.8139354711953776e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 240,
+     "area_share": 0.024,
+     "p_measured": 0.0,
+     "p_analytic": 8.334935342234155e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 199,
+     "area_share": 0.0199,
+     "p_measured": 0.020100502512562814,
+     "p_analytic": 0.00040560091644094493,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 51,
+     "area_share": 0.0051,
+     "p_measured": 0.29411764705882354,
+     "p_analytic": 0.23952843740008845,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 44,
+     "area_share": 0.0044,
+     "p_measured": 0.6363636363636364,
+     "p_analytic": 0.7205977117813562,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 106,
+     "area_share": 0.0106,
+     "p_measured": 1.0,
+     "p_analytic": 0.99871272579661,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 195,
+     "area_share": 0.0195,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 358,
+     "area_share": 0.0358,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S4_s2_t600": {
+   "shares": {
+    "inside": 0.071,
+    "inside_below_assumed_rho": 0.0049,
+    "outside_above_assumed_eps": 0.0049
+   },
+   "kl_area_mean": 0.10560355400942262,
+   "real_miss_rate": 0.02405815593098426,
+   "real_fa_rate": 0.001620836014484809,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.007099999999999998,
+     "fa": 0.09290000000000001
+    },
+    "real_area": {
+     "miss": 0.0017081290710998821,
+     "fa": 0.0015057566574563877
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8795,
+     "area_share": 0.8795,
+     "p_measured": 0.0,
+     "p_analytic": 2.190195654953167e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 249,
+     "area_share": 0.0249,
+     "p_measured": 0.0,
+     "p_analytic": 8.51295342448065e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 197,
+     "area_share": 0.0197,
+     "p_measured": 0.01015228426395939,
+     "p_analytic": 0.0004316990315245051,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 49,
+     "area_share": 0.0049,
+     "p_measured": 0.30612244897959184,
+     "p_analytic": 0.25754757199610123,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 49,
+     "area_share": 0.0049,
+     "p_measured": 0.7142857142857143,
+     "p_analytic": 0.689698093463413,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 105,
+     "area_share": 0.0105,
+     "p_measured": 0.9904761904761905,
+     "p_analytic": 0.998962027594736,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 195,
+     "area_share": 0.0195,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 361,
+     "area_share": 0.0361,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "S4_s2_t900": {
+   "shares": {
+    "inside": 0.0701,
+    "inside_below_assumed_rho": 0.004,
+    "outside_above_assumed_eps": 0.0044
+   },
+   "kl_area_mean": 0.10524309442641107,
+   "real_miss_rate": 0.018006839794598717,
+   "real_fa_rate": 0.00144813948376775,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.007009999999999998,
+     "fa": 0.09299
+    },
+    "real_area": {
+     "miss": 0.0012622794696013663,
+     "fa": 0.0013466249059556307
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8908,
+     "area_share": 0.8908,
+     "p_measured": 0.0,
+     "p_analytic": 1.5917524482587019e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 184,
+     "area_share": 0.0184,
+     "p_measured": 0.0,
+     "p_analytic": 7.65170126802531e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 163,
+     "area_share": 0.0163,
+     "p_measured": 0.006134969325153374,
+     "p_analytic": 0.0004520247280470701,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 44,
+     "area_share": 0.0044,
+     "p_measured": 0.3409090909090909,
+     "p_analytic": 0.25758715051902736,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 40,
+     "area_share": 0.004,
+     "p_measured": 0.625,
+     "p_analytic": 0.7291439043093254,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 102,
+     "area_share": 0.0102,
+     "p_measured": 0.9803921568627451,
+     "p_analytic": 0.9990824495018139,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 194,
+     "area_share": 0.0194,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 365,
+     "area_share": 0.0365,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  }
+ },
+ "controlled_summary": {
+  "fields": 48,
+  "inside_share_mean": 0.06904375,
+  "band_inside_share_mean": 0.0037625000000000002,
+  "band_outside_share_mean": 0.00541875,
+  "kl_area_mean": 0.10540418169746622,
+  "real_miss_rate_mean": 0.017287704719036706,
+  "real_fa_rate_mean": 0.00194192327409303,
+  "miss_volume_ratio": 0.17287704719036703,
+  "fa_volume_ratio": 0.019419232740930298
+ },
+ "measured": {
+  "M1_t0": {
+   "shares": {
+    "inside": 0.0603,
+    "inside_below_assumed_rho": 0.0023,
+    "outside_above_assumed_eps": 0.0033
+   },
+   "kl_area_mean": 0.10543595539523201,
+   "real_miss_rate": 0.0101643794434646,
+   "real_fa_rate": 0.0011597743243640833,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.006029999999999999,
+     "fa": 0.09397
+    },
+    "real_area": {
+     "miss": 0.0006129120804409078,
+     "fa": 0.001089839932604929
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 9201,
+     "area_share": 0.9201,
+     "p_measured": 0.0,
+     "p_analytic": 9.872975882525267e-24,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 72,
+     "area_share": 0.0072,
+     "p_measured": 0.0,
+     "p_analytic": 1.5153146838637587e-10,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 91,
+     "area_share": 0.0091,
+     "p_measured": 0.01098901098901099,
+     "p_analytic": 0.0005247940169079601,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 33,
+     "area_share": 0.0033,
+     "p_measured": 0.36363636363636365,
+     "p_analytic": 0.2940036959560349,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 23,
+     "area_share": 0.0023,
+     "p_measured": 0.7391304347826086,
+     "p_analytic": 0.7688492281769778,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 44,
+     "area_share": 0.0044,
+     "p_measured": 1.0,
+     "p_analytic": 0.9991509538509794,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 160,
+     "area_share": 0.016,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 376,
+     "area_share": 0.0376,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "M1_t300": {
+   "shares": {
+    "inside": 0.0633,
+    "inside_below_assumed_rho": 0.0023,
+    "outside_above_assumed_eps": 0.0039
+   },
+   "kl_area_mean": 0.10504430992455825,
+   "real_miss_rate": 0.010903527888482367,
+   "real_fa_rate": 0.0010301200158310574,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.006329999999999998,
+     "fa": 0.09367
+    },
+    "real_area": {
+     "miss": 0.0006901933153409366,
+     "fa": 0.0009649134188289514
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 9087,
+     "area_share": 0.9087,
+     "p_measured": 0.0,
+     "p_analytic": 1.0321931158684603e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 127,
+     "area_share": 0.0127,
+     "p_measured": 0.0,
+     "p_analytic": 2.2186982946274205e-10,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 114,
+     "area_share": 0.0114,
+     "p_measured": 0.008771929824561403,
+     "p_analytic": 0.0007100373518551761,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 39,
+     "area_share": 0.0039,
+     "p_measured": 0.20512820512820512,
+     "p_analytic": 0.20334699854598282,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 23,
+     "area_share": 0.0023,
+     "p_measured": 0.782608695652174,
+     "p_analytic": 0.7371954594602492,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 87,
+     "area_share": 0.0087,
+     "p_measured": 1.0,
+     "p_analytic": 0.9995829226317968,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 198,
+     "area_share": 0.0198,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 325,
+     "area_share": 0.0325,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "M1_t600": {
+   "shares": {
+    "inside": 0.0655,
+    "inside_below_assumed_rho": 0.0028,
+    "outside_above_assumed_eps": 0.0036
+   },
+   "kl_area_mean": 0.10512617240528697,
+   "real_miss_rate": 0.014195321611684575,
+   "real_fa_rate": 0.0012989542021321263,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.0065499999999999985,
+     "fa": 0.09345
+    },
+    "real_area": {
+     "miss": 0.0009297935655653422,
+     "fa": 0.001213872701892472
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8998,
+     "area_share": 0.8998,
+     "p_measured": 0.0,
+     "p_analytic": 1.3707685850468687e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 164,
+     "area_share": 0.0164,
+     "p_measured": 0.0,
+     "p_analytic": 6.457304782943486e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 147,
+     "area_share": 0.0147,
+     "p_measured": 0.013605442176870748,
+     "p_analytic": 0.000693062828100521,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 36,
+     "area_share": 0.0036,
+     "p_measured": 0.2222222222222222,
+     "p_analytic": 0.2691150677270892,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 28,
+     "area_share": 0.0028,
+     "p_measured": 0.8571428571428571,
+     "p_analytic": 0.7407389546383026,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 99,
+     "area_share": 0.0099,
+     "p_measured": 0.98989898989899,
+     "p_analytic": 0.9989939224875475,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 244,
+     "area_share": 0.0244,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 284,
+     "area_share": 0.0284,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "M1_t900": {
+   "shares": {
+    "inside": 0.0676,
+    "inside_below_assumed_rho": 0.0043,
+    "outside_above_assumed_eps": 0.0044
+   },
+   "kl_area_mean": 0.10526534293970695,
+   "real_miss_rate": 0.02087945498069188,
+   "real_fa_rate": 0.0013797160242329741,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.006759999999999998,
+     "fa": 0.09324
+    },
+    "real_area": {
+     "miss": 0.0014114511566947756,
+     "fa": 0.0012864472209948251
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8948,
+     "area_share": 0.8948,
+     "p_measured": 0.0,
+     "p_analytic": 1.328192236352305e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 176,
+     "area_share": 0.0176,
+     "p_measured": 0.0,
+     "p_analytic": 8.541619894926561e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 156,
+     "area_share": 0.0156,
+     "p_measured": 0.0,
+     "p_analytic": 0.00045670783400092446,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 44,
+     "area_share": 0.0044,
+     "p_measured": 0.2727272727272727,
+     "p_analytic": 0.24587845035987393,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 43,
+     "area_share": 0.0043,
+     "p_measured": 0.6976744186046512,
+     "p_analytic": 0.7136292556274872,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 103,
+     "area_share": 0.0103,
+     "p_measured": 0.970873786407767,
+     "p_analytic": 0.9992575644872277,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 270,
+     "area_share": 0.027,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 260,
+     "area_share": 0.026,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "M2_t0": {
+   "shares": {
+    "inside": 0.0554,
+    "inside_below_assumed_rho": 0.0017,
+    "outside_above_assumed_eps": 0.0016
+   },
+   "kl_area_mean": 0.10530202324182494,
+   "real_miss_rate": 0.009853007630227228,
+   "real_fa_rate": 0.0005270357914683645,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.005539999999999999,
+     "fa": 0.09446
+    },
+    "real_area": {
+     "miss": 0.0005458566227145883,
+     "fa": 0.0004978380086210171
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 9322,
+     "area_share": 0.9322,
+     "p_measured": 0.0,
+     "p_analytic": 9.904962937719524e-24,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 48,
+     "area_share": 0.0048,
+     "p_measured": 0.0,
+     "p_analytic": 7.20865390772601e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 60,
+     "area_share": 0.006,
+     "p_measured": 0.016666666666666666,
+     "p_analytic": 0.0008540029089249858,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 16,
+     "area_share": 0.0016,
+     "p_measured": 0.25,
+     "p_analytic": 0.23784950165120178,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 17,
+     "area_share": 0.0017,
+     "p_measured": 0.7647058823529411,
+     "p_analytic": 0.7244486935728542,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 45,
+     "area_share": 0.0045,
+     "p_measured": 1.0,
+     "p_analytic": 0.9993076438118189,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 132,
+     "area_share": 0.0132,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 360,
+     "area_share": 0.036,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "M2_t300": {
+   "shares": {
+    "inside": 0.0576,
+    "inside_below_assumed_rho": 0.002,
+    "outside_above_assumed_eps": 0.0017
+   },
+   "kl_area_mean": 0.1053447935012676,
+   "real_miss_rate": 0.010537323718748381,
+   "real_fa_rate": 0.0007447297983903922,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.005759999999999999,
+     "fa": 0.09424
+    },
+    "real_area": {
+     "miss": 0.0006069498461999076,
+     "fa": 0.0007018333620031056
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 9245,
+     "area_share": 0.9245,
+     "p_measured": 0.0,
+     "p_analytic": 9.779684307779931e-24,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 82,
+     "area_share": 0.0082,
+     "p_measured": 0.0,
+     "p_analytic": 2.0548832030952751e-10,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 80,
+     "area_share": 0.008,
+     "p_measured": 0.0,
+     "p_analytic": 0.0010181396660834743,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 17,
+     "area_share": 0.0017,
+     "p_measured": 0.29411764705882354,
+     "p_analytic": 0.3435752261558924,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 20,
+     "area_share": 0.002,
+     "p_measured": 0.9,
+     "p_analytic": 0.740771031415552,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 57,
+     "area_share": 0.0057,
+     "p_measured": 0.9824561403508771,
+     "p_analytic": 0.9989963848083037,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 185,
+     "area_share": 0.0185,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 314,
+     "area_share": 0.0314,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "M2_t600": {
+   "shares": {
+    "inside": 0.0584,
+    "inside_below_assumed_rho": 0.0024,
+    "outside_above_assumed_eps": 0.0028
+   },
+   "kl_area_mean": 0.10521348550900418,
+   "real_miss_rate": 0.013462790043379358,
+   "real_fa_rate": 0.0008368104552734161,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.005839999999999999,
+     "fa": 0.09416000000000001
+    },
+    "real_area": {
+     "miss": 0.0007862269385333591,
+     "fa": 0.0007879407246854486
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 9203,
+     "area_share": 0.9203,
+     "p_measured": 0.0,
+     "p_analytic": 1.0428021824366657e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 95,
+     "area_share": 0.0095,
+     "p_measured": 0.0,
+     "p_analytic": 1.5388638998212356e-10,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 90,
+     "area_share": 0.009,
+     "p_measured": 0.022222222222222223,
+     "p_analytic": 0.0004425052918896625,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 28,
+     "area_share": 0.0028,
+     "p_measured": 0.17857142857142858,
+     "p_analytic": 0.2451901053587589,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 24,
+     "area_share": 0.0024,
+     "p_measured": 0.7083333333333334,
+     "p_analytic": 0.7261368417304729,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 69,
+     "area_share": 0.0069,
+     "p_measured": 0.9565217391304348,
+     "p_analytic": 0.9992569017624938,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 189,
+     "area_share": 0.0189,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 302,
+     "area_share": 0.0302,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "M2_t900": {
+   "shares": {
+    "inside": 0.0587,
+    "inside_below_assumed_rho": 0.003,
+    "outside_above_assumed_eps": 0.0026
+   },
+   "kl_area_mean": 0.10510915591652563,
+   "real_miss_rate": 0.013494032826610325,
+   "real_fa_rate": 0.0009327795667144627,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.0058699999999999985,
+     "fa": 0.09413
+    },
+    "real_area": {
+     "miss": 0.0007920997269220217,
+     "fa": 0.0008780254061483238
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 9166,
+     "area_share": 0.9166,
+     "p_measured": 0.0,
+     "p_analytic": 1.0795204749430208e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 117,
+     "area_share": 0.0117,
+     "p_measured": 0.0,
+     "p_analytic": 1.4487623023480362e-10,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 104,
+     "area_share": 0.0104,
+     "p_measured": 0.009615384615384616,
+     "p_analytic": 0.00100059151589953,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 26,
+     "area_share": 0.0026,
+     "p_measured": 0.23076923076923078,
+     "p_analytic": 0.2637614643154028,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 30,
+     "area_share": 0.003,
+     "p_measured": 0.8333333333333334,
+     "p_analytic": 0.7745768500240899,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 76,
+     "area_share": 0.0076,
+     "p_measured": 0.9868421052631579,
+     "p_analytic": 0.9996525982628406,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 194,
+     "area_share": 0.0194,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 287,
+     "area_share": 0.0287,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "M3_t0": {
+   "shares": {
+    "inside": 0.0495,
+    "inside_below_assumed_rho": 0.0009,
+    "outside_above_assumed_eps": 0.0017
+   },
+   "kl_area_mean": 0.10529361549762843,
+   "real_miss_rate": 0.006336390529732228,
+   "real_fa_rate": 0.0005849862591722243,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.0049499999999999995,
+     "fa": 0.09505000000000001
+    },
+    "real_area": {
+     "miss": 0.0003136513312217466,
+     "fa": 0.0005560294393431992
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 9346,
+     "area_share": 0.9346,
+     "p_measured": 0.0,
+     "p_analytic": 9.220224225596203e-24,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 70,
+     "area_share": 0.007,
+     "p_measured": 0.0,
+     "p_analytic": 1.9541133571098736e-09,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 72,
+     "area_share": 0.0072,
+     "p_measured": 0.013888888888888888,
+     "p_analytic": 0.0004437487626405388,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 17,
+     "area_share": 0.0017,
+     "p_measured": 0.47058823529411764,
+     "p_analytic": 0.282944105862515,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 9,
+     "area_share": 0.0009,
+     "p_measured": 0.6666666666666666,
+     "p_analytic": 0.7375708348732848,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 63,
+     "area_share": 0.0063,
+     "p_measured": 1.0,
+     "p_analytic": 0.9997418295187813,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 120,
+     "area_share": 0.012,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 303,
+     "area_share": 0.0303,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "M3_t300": {
+   "shares": {
+    "inside": 0.0506,
+    "inside_below_assumed_rho": 0.0031,
+    "outside_above_assumed_eps": 0.0048
+   },
+   "kl_area_mean": 0.10493726110572857,
+   "real_miss_rate": 0.02000698905198084,
+   "real_fa_rate": 0.0012838575065031717,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.0050599999999999985,
+     "fa": 0.09494000000000001
+    },
+    "real_area": {
+     "miss": 0.0010123536460302336,
+     "fa": 0.0012188943166741113
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 9127,
+     "area_share": 0.9127,
+     "p_measured": 0.0,
+     "p_analytic": 1.2346380610008396e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 170,
+     "area_share": 0.017,
+     "p_measured": 0.0,
+     "p_analytic": 4.457357001404456e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 149,
+     "area_share": 0.0149,
+     "p_measured": 0.03355704697986577,
+     "p_analytic": 0.00020256143006525142,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 48,
+     "area_share": 0.0048,
+     "p_measured": 0.1875,
+     "p_analytic": 0.21753588513609784,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 31,
+     "area_share": 0.0031,
+     "p_measured": 0.8387096774193549,
+     "p_analytic": 0.7571182966657299,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 91,
+     "area_share": 0.0091,
+     "p_measured": 0.989010989010989,
+     "p_analytic": 0.9982238492845273,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 135,
+     "area_share": 0.0135,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 249,
+     "area_share": 0.0249,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "M3_t600": {
+   "shares": {
+    "inside": 0.0486,
+    "inside_below_assumed_rho": 0.0039,
+    "outside_above_assumed_eps": 0.0058
+   },
+   "kl_area_mean": 0.10551398597153812,
+   "real_miss_rate": 0.024288450866812306,
+   "real_fa_rate": 0.002075399949170886,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.004859999999999999,
+     "fa": 0.09514
+    },
+    "real_area": {
+     "miss": 0.0011804187121270803,
+     "fa": 0.0019745355116411807
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 9028,
+     "area_share": 0.9028,
+     "p_measured": 0.0,
+     "p_analytic": 1.7168004053053013e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 221,
+     "area_share": 0.0221,
+     "p_measured": 0.0,
+     "p_analytic": 8.928399231262679e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 209,
+     "area_share": 0.0209,
+     "p_measured": 0.009569377990430622,
+     "p_analytic": 0.000387543260698674,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 56,
+     "area_share": 0.0056,
+     "p_measured": 0.32142857142857145,
+     "p_analytic": 0.29345121624752907,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 39,
+     "area_share": 0.0039,
+     "p_measured": 0.6666666666666666,
+     "p_analytic": 0.7359229501607877,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 77,
+     "area_share": 0.0077,
+     "p_measured": 0.987012987012987,
+     "p_analytic": 0.9994512380175711,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 147,
+     "area_share": 0.0147,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 223,
+     "area_share": 0.0223,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "M3_t900": {
+   "shares": {
+    "inside": 0.0481,
+    "inside_below_assumed_rho": 0.0031,
+    "outside_above_assumed_eps": 0.0046
+   },
+   "kl_area_mean": 0.10505548221137087,
+   "real_miss_rate": 0.0224873470019189,
+   "real_fa_rate": 0.0014946859471604973,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.004809999999999998,
+     "fa": 0.09519
+    },
+    "real_area": {
+     "miss": 0.0010816413907923017,
+     "fa": 0.0014227915531020774
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 8956,
+     "area_share": 0.8956,
+     "p_measured": 0.0,
+     "p_analytic": 1.435365705131901e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 265,
+     "area_share": 0.0265,
+     "p_measured": 0.0,
+     "p_analytic": 1.1520893112678069e-10,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 252,
+     "area_share": 0.0252,
+     "p_measured": 0.007936507936507936,
+     "p_analytic": 0.0003698914832947573,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 46,
+     "area_share": 0.0046,
+     "p_measured": 0.34782608695652173,
+     "p_analytic": 0.24145384764901512,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 31,
+     "area_share": 0.0031,
+     "p_measured": 0.6129032258064516,
+     "p_analytic": 0.6940394364283372,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 83,
+     "area_share": 0.0083,
+     "p_measured": 0.9759036144578314,
+     "p_analytic": 0.9986985288070679,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 171,
+     "area_share": 0.0171,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 196,
+     "area_share": 0.0196,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "M4_t0": {
+   "shares": {
+    "inside": 0.0396,
+    "inside_below_assumed_rho": 0.001,
+    "outside_above_assumed_eps": 0.0011
+   },
+   "kl_area_mean": 0.10516418572882542,
+   "real_miss_rate": 0.005684577563651705,
+   "real_fa_rate": 0.0003543838359721171,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.003959999999999999,
+     "fa": 0.09604000000000001
+    },
+    "real_area": {
+     "miss": 0.00022510927152060586,
+     "fa": 0.0003403502360676213
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 9501,
+     "area_share": 0.9501,
+     "p_measured": 0.0,
+     "p_analytic": 8.406645669676658e-24,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 43,
+     "area_share": 0.0043,
+     "p_measured": 0.0,
+     "p_analytic": 1.1859520718881067e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 49,
+     "area_share": 0.0049,
+     "p_measured": 0.0,
+     "p_analytic": 0.0013567930100726508,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 11,
+     "area_share": 0.0011,
+     "p_measured": 0.09090909090909091,
+     "p_analytic": 0.23936573831039892,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 10,
+     "area_share": 0.001,
+     "p_measured": 0.7,
+     "p_analytic": 0.8294583348733295,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 20,
+     "area_share": 0.002,
+     "p_measured": 1.0,
+     "p_analytic": 0.9985020892955071,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 91,
+     "area_share": 0.0091,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 275,
+     "area_share": 0.0275,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "M4_t300": {
+   "shares": {
+    "inside": 0.0437,
+    "inside_below_assumed_rho": 0.0021,
+    "outside_above_assumed_eps": 0.0024
+   },
+   "kl_area_mean": 0.10506605252142198,
+   "real_miss_rate": 0.014468398678838312,
+   "real_fa_rate": 0.0007799529649566739,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.004369999999999999,
+     "fa": 0.09563
+    },
+    "real_area": {
+     "miss": 0.0006322690222652334,
+     "fa": 0.0007458690203880672
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 9354,
+     "area_share": 0.9354,
+     "p_measured": 0.0,
+     "p_analytic": 1.0224017427397039e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 92,
+     "area_share": 0.0092,
+     "p_measured": 0.0,
+     "p_analytic": 1.4508951511547865e-10,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 93,
+     "area_share": 0.0093,
+     "p_measured": 0.021505376344086023,
+     "p_analytic": 0.00065582374392181,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 24,
+     "area_share": 0.0024,
+     "p_measured": 0.375,
+     "p_analytic": 0.2394376701330505,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 21,
+     "area_share": 0.0021,
+     "p_measured": 0.7619047619047619,
+     "p_analytic": 0.7540500867058455,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 55,
+     "area_share": 0.0055,
+     "p_measured": 0.9454545454545454,
+     "p_analytic": 0.9985580008355902,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 133,
+     "area_share": 0.0133,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 228,
+     "area_share": 0.0228,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "M4_t600": {
+   "shares": {
+    "inside": 0.0457,
+    "inside_below_assumed_rho": 0.0031,
+    "outside_above_assumed_eps": 0.0033
+   },
+   "kl_area_mean": 0.10504692767859479,
+   "real_miss_rate": 0.019036108301882404,
+   "real_fa_rate": 0.0010750210273404756,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.0045699999999999985,
+     "fa": 0.09543000000000001
+    },
+    "real_area": {
+     "miss": 0.0008699501493960234,
+     "fa": 0.001025892566391016
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 9255,
+     "area_share": 0.9255,
+     "p_measured": 0.0,
+     "p_analytic": 1.0895200703639468e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 131,
+     "area_share": 0.0131,
+     "p_measured": 0.0,
+     "p_analytic": 7.329381312116496e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 124,
+     "area_share": 0.0124,
+     "p_measured": 0.016129032258064516,
+     "p_analytic": 0.00046308856486386684,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 33,
+     "area_share": 0.0033,
+     "p_measured": 0.21212121212121213,
+     "p_analytic": 0.2619022889770327,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 31,
+     "area_share": 0.0031,
+     "p_measured": 0.7741935483870968,
+     "p_analytic": 0.7573251888489028,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 75,
+     "area_share": 0.0075,
+     "p_measured": 1.0,
+     "p_analytic": 0.9992081408945119,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 161,
+     "area_share": 0.0161,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 190,
+     "area_share": 0.019,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  },
+  "M4_t900": {
+   "shares": {
+    "inside": 0.0467,
+    "inside_below_assumed_rho": 0.0028,
+    "outside_above_assumed_eps": 0.004
+   },
+   "kl_area_mean": 0.10536053535195988,
+   "real_miss_rate": 0.02296898386636259,
+   "real_fa_rate": 0.0013654840640028117,
+   "volumes": {
+    "assumed_area": {
+     "miss": 0.004669999999999999,
+     "fa": 0.09533000000000001
+    },
+    "real_area": {
+     "miss": 0.001072651546559126,
+     "fa": 0.0013017159582138804
+    }
+   },
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "cells": 9184,
+     "area_share": 0.9184,
+     "p_measured": 0.0,
+     "p_analytic": 1.1059440709603307e-23,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "cells": 163,
+     "area_share": 0.0163,
+     "p_measured": 0.0,
+     "p_analytic": 9.493585195985687e-11,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.1744,
+     "cells": 146,
+     "area_share": 0.0146,
+     "p_measured": 0.0,
+     "p_analytic": 0.00048570070090212105,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.1744,
+     "hi": 0.2,
+     "cells": 40,
+     "area_share": 0.004,
+     "p_measured": 0.425,
+     "p_analytic": 0.28660854656233425,
+     "p_assumed": 0.1
+    },
+    {
+     "lo": 0.2,
+     "hi": 0.2256,
+     "cells": 28,
+     "area_share": 0.0028,
+     "p_measured": 0.6071428571428571,
+     "p_analytic": 0.6870175570969153,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.2256,
+     "hi": 0.3,
+     "cells": 95,
+     "area_share": 0.0095,
+     "p_measured": 1.0,
+     "p_analytic": 0.9984450538858284,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.3,
+     "hi": 0.5,
+     "cells": 185,
+     "area_share": 0.0185,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    },
+    {
+     "lo": 0.5,
+     "hi": 9.0,
+     "cells": 159,
+     "area_share": 0.0159,
+     "p_measured": 1.0,
+     "p_analytic": 1.0,
+     "p_assumed": 0.9
+    }
+   ]
+  }
+ },
+ "measured_summary": {
+  "fields": 16,
+  "inside_share_mean": 0.05370625,
+  "band_inside_share_mean": 0.0025499999999999997,
+  "band_outside_share_mean": 0.0032250000000000004,
+  "kl_area_mean": 0.10520495530627966,
+  "real_miss_rate_mean": 0.01492294275027925,
+  "real_fa_rate_mean": 0.0010577307332928583,
+  "miss_volume_ratio": 0.1492294275027925,
+  "fa_volume_ratio": 0.010577307332928583
+ },
+ "informative": {
+  "runs": 5,
+  "n_samples_median": 125.0,
+  "n_contested_median": 13.0,
+  "contested_share_median": 0.104,
+  "n_contra_median": 10.0,
+  "contra_share_median": 0.08387096774193549
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "generator": {
+  "scenario": "S4",
+  "rows": [
+   {
+    "t_s": 0.0,
+    "p_hit_inside_analytic": 0.9804,
+    "p_fa_outside_analytic": 0.0016,
+    "p_hit_inside_mc": 0.9795,
+    "p_fa_outside_mc": 0.0015,
+    "oil_area_share": 0.0689,
+    "oil_area_share_mc": 0.0691,
+    "transition_band_area_km2": 0.048,
+    "transition_band_share_of_oil": 0.1722,
+    "assumed_rho": 0.9,
+    "assumed_eps": 0.1,
+    "c_det": 0.2,
+    "sigma_n": 0.02,
+    "cell_size_m": 20.0
+   },
+   {
+    "t_s": 600.0,
+    "p_hit_inside_analytic": 0.9804,
+    "p_fa_outside_analytic": 0.0017,
+    "p_hit_inside_mc": 0.981,
+    "p_fa_outside_mc": 0.0019,
+    "oil_area_share": 0.0705,
+    "oil_area_share_mc": 0.0701,
+    "transition_band_area_km2": 0.049,
+    "transition_band_share_of_oil": 0.1725,
+    "assumed_rho": 0.9,
+    "assumed_eps": 0.1,
+    "c_det": 0.2,
+    "sigma_n": 0.02,
+    "cell_size_m": 20.0
+   }
+  ]
+ },
+ "replay_S4_5seeds": {
+  "fixed": {
+   "e_delta_median": 50.0,
+   "mode_rank_median": 1,
+   "posterior_at_truth_median": 1.0,
+   "success_rate": 1.0,
+   "n_lock_median": 134,
+   "n_lock_values": [
+    134,
+    257,
+    56,
+    102,
+    638
+   ]
+  },
+  "matched": {
+   "e_delta_median": 50.0,
+   "mode_rank_median": 1,
+   "posterior_at_truth_median": 1.0,
+   "success_rate": 1.0,
+   "n_lock_median": 104,
+   "n_lock_values": [
+    104,
+    196,
+    41,
+    43,
+    634
+   ]
+  },
+  "loose": {
+   "e_delta_median": 50.0,
+   "mode_rank_median": 1,
+   "posterior_at_truth_median": 1.0,
+   "success_rate": 1.0,
+   "n_lock_median": 282,
+   "n_lock_values": [
+    314,
+    282,
+    270,
+    139,
+    773
+   ]
+  },
+  "tight": {
+   "e_delta_median": 50.0,
+   "mode_rank_median": 1,
+   "posterior_at_truth_median": 1.0,
+   "success_rate": 1.0,
+   "n_lock_median": 104,
+   "n_lock_values": [
+    104,
+    196,
+    41,
+    43,
+    634
+   ]
+  },
+  "boundary": {
+   "e_delta_median": 529.7405,
+   "mode_rank_median": 48,
+   "posterior_at_truth_median": 0.0,
+   "success_rate": 0.0,
+   "n_lock_median": null,
+   "n_lock_values": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "boundary_capped": {
+   "e_delta_median": 564.0257,
+   "mode_rank_median": 77,
+   "posterior_at_truth_median": 0.0,
+   "success_rate": 0.0,
+   "n_lock_median": null,
+   "n_lock_values": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  }
+ }
+}

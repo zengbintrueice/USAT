@@ -1,0 +1,25 @@
+{
+  "pangaea_tag": "ow-0775-01-001824",
+  "product": "S1A_IW_GRDH_1SDV_20191002T154935_20191002T155000_029282_0353D1_AD9D",
+  "acquisition_utc": "2019-10-02T15:48:45",
+  "centre_lat": 34.0949131414136,
+  "centre_lon": 32.63240014476565,
+  "grants": "Sentinel-1 GRD via AWS open mirror",
+  "pixel_size_m": [
+    9.994981293147838,
+    9.805720383739349
+  ],
+  "area_km2_10m": 2.3644,
+  "area_km2_20m": 2.4688,
+  "perimeter_km": 32.32,
+  "extent_km": [
+    7.1,
+    3.06
+  ],
+  "threshold_db_below_median": 2.0,
+  "annotation": "S1A_IW_GRDH_1SDV_20191002T154935_20191002T155000_029282_0353D1_AD9D_iw-vv.xml",
+  "inverse_residual_m": [
+    0.0,
+    6.531324586514153e-10
+  ]
+}

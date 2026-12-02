@@ -1,0 +1,14 @@
+# 卫星先验参数（USV 开场知道的粗糙估计）
+prior:
+  # 先验类型: rectangle / gaussian
+  type: rectangle
+  # 矩形范围（米），故意给大，覆盖真实油膜
+  rectangle:
+    x_min: 800.0
+    x_max: 1600.0
+    y_min: 600.0
+    y_max: 1400.0
+  # 先验噪声标准差（浓度观测噪声）
+  noise_std: 0.05
+  # 先验不确定度初始值（用于 GP 初始化）
+  initial_variance: 0.5

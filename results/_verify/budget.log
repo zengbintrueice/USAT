@@ -1,0 +1,7 @@
+M-00011    bnd  1792 | tr(I)     11.2 | CRLB  0.60 m | floor  35.4 m | nodes   121 | N(30 m)  0.0 | N(10 m)  0.0
+M-00493    bnd  1958 | tr(I)     11.7 | CRLB  0.59 m | floor  35.4 m | nodes   121 | N(30 m)  0.0 | N(10 m)  0.0
+M-00260    bnd  1136 | tr(I)      6.7 | CRLB  0.81 m | floor  35.4 m | nodes   121 | N(30 m)  0.0 | N(10 m)  0.0
+M-00630    bnd   760 | tr(I)     4.28 | CRLB  1.07 m | floor  35.4 m | nodes   121 | N(30 m)  0.0 | N(10 m)  0.0
+ow-0447    bnd   766 | tr(I)     4.53 | CRLB  0.98 m | floor   0.0 m | nodes   289 | N(30 m)  0.0 | N(10 m)  0.0
+ow-0775    bnd  2414 | tr(I)     14.2 | CRLB  0.54 m | floor   0.0 m | nodes  1089 | N(30 m)  0.0 | N(10 m)  0.0
+written results/real_field/stage1/real/error_budget.json

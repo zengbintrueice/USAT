@@ -1,0 +1,11 @@
+M1 ADD seed=0 err=49.7 t=390s dist=2968 (0.9s)
+M1 ADD seed=1 err=46.9 t=290s dist=2264 (0.7s)
+M1 ADD seed=2 err=57.4 t=360s dist=2670 (0.8s)
+M3 ADD seed=0 err=48.3 t=530s dist=3802 (1.1s)
+M3 ADD seed=1 err=50.8 t=323s dist=2904 (0.8s)
+M3 ADD seed=2 err=49.5 t=410s dist=3364 (0.9s)
+
+                  mean  std
+scenario method           
+M1       ADD     51.4  5.4
+M3       ADD     49.5  1.2

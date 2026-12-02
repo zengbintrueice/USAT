@@ -1,0 +1,36 @@
+{
+  "scene": {
+    "tag": "s1_20190206",
+    "product": "S1A_IW_GRDH_1SDV_20190206T110948_20190206T111017_025808_02DED8_2C35",
+    "acquisition_utc": "2019-02-06T11:09:48",
+    "mission_start_utc": "2019-02-06T12:00:00",
+    "centre": [
+      26.447,
+      -79.981
+    ],
+    "age_min": 51.0,
+    "res": "6km"
+  },
+  "hours_in_table": 191,
+  "hours_with_a_block": 191,
+  "cells_per_hour_median": 2.0,
+  "radar_at_mission_start": {
+    "u": 0.08499999344348907,
+    "v": 0.5449999570846558
+  },
+  "drifter_truth_hour": {
+    "u": -0.04456961340159538,
+    "v": 0.35158566666664925,
+    "displacement_m": 1275.837823360332,
+    "heading_deg": 352.7752967767591
+  },
+  "drift_over_age_m": [
+    -168.4454599605529,
+    1180.0550813334298
+  ],
+  "prior_offset_m": [
+    168.4454599605529,
+    -1180.0550813334298
+  ],
+  "diff_m_per_h": 838.0918356578494
+}
